@@ -17,7 +17,7 @@ export function DemoRibbon() {
   const [confirm, setConfirm] = React.useState(false);
   const reset = useStore((s) => s.reset);
   return (
-    <div className="no-print flex flex-wrap items-center justify-center gap-3 bg-teal-ribbon px-5 py-2 text-[13px] text-mint">
+    <div className="no-print z-40 flex flex-wrap items-center justify-center gap-3 bg-teal-ribbon px-5 py-2 text-[13px] text-mint md:sticky md:top-0 md:h-10 md:flex-nowrap md:py-0">
       <span>You're exploring a live demo with sample data</span>
       <a href="https://www.berryxsystems.com/" target="_blank" rel="noreferrer" className="rounded-full bg-mint px-3 py-1 font-semibold text-teal-ribbon hover:text-teal-ribbon">Book a demo</a>
       <span className="hidden items-center gap-3 sm:flex">
@@ -44,7 +44,7 @@ function useBadges(): Record<BadgeKey, number> {
 
 function Rail({ active }: { active?: Area }) {
   return (
-    <nav aria-label="Main" className="no-print sticky top-0 hidden h-screen max-h-[calc(100vh)] w-[84px] flex-none flex-col items-center gap-1 overflow-y-auto bg-teal-deep px-2.5 py-[18px] md:flex">
+    <nav aria-label="Main" className="no-print sticky top-10 hidden h-[calc(100vh-2.5rem)] w-[84px] flex-none flex-col items-center gap-1 overflow-y-auto bg-teal-deep px-2.5 py-[18px] md:flex">
       <NavLink to="/home" aria-label="RxFlow home" className="mb-3.5 [@media(max-height:860px)]:mb-2"><Logo size={40} /></NavLink>
       {AREAS.map((a) => (
         <NavLink key={a.id} to={a.base} data-tour={`rail-${a.id}`}
@@ -62,7 +62,7 @@ function SubMenu({ area }: { area: Area }) {
   const badges = useBadges();
   const navigate = useNavigate();
   return (
-    <aside aria-label={`${area.title} menu`} className="no-print sticky top-0 hidden max-h-screen w-[230px] flex-none flex-col gap-1.5 overflow-y-auto border-r border-line bg-white px-4 py-7 lg:flex">
+    <aside aria-label={`${area.title} menu`} className="no-print sticky top-10 hidden max-h-[calc(100vh-2.5rem)] w-[230px] flex-none flex-col gap-1.5 overflow-y-auto border-r border-line bg-white px-4 py-7 lg:flex">
       <div className="px-2.5 pb-3.5">
         <div className="font-display text-xl font-bold">{area.title}</div>
         <div className="mt-1 text-[13px] text-ink-muted">{area.tagline}</div>
