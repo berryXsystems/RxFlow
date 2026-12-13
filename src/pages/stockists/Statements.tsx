@@ -1,4 +1,5 @@
 import * as React from 'react';
+import { useSearchParams } from 'react-router-dom';
 import { format, parseISO } from 'date-fns';
 import { toast } from 'sonner';
 import { useDB, useD, useDispatch } from '@/store';
@@ -14,7 +15,8 @@ export default function Statements() {
   const db = useDB();
   const D = useD();
   const dispatch = useDispatch();
-  const [month, setMonth] = React.useState('2026-11');
+  const [sp] = useSearchParams();
+  const [month, setMonth] = React.useState(sp.get('m') ?? '2026-11');
   const [open, setOpen] = useOpenParam();
   const inProgress = month === '2026-12';
   const rows = db.stockists.filter((s) => s.onboarded.slice(0, 7) <= month).map((s) => {

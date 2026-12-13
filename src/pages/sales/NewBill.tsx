@@ -82,7 +82,16 @@ export default function NewBill() {
 
   React.useEffect(() => {
     const o = sp.get('order');
-    if (o) loadOrders(o.split(','));
+    if (o) return loadOrders(o.split(','));
+    const party = sp.get('party');
+    if (party && (D.stockist.has(party) || D.doctor.has(party))) {
+      const type = D.stockist.has(party) ? 'stockist' : 'doctor';
+      setPartyType(type);
+      setPartyId(party);
+      setMrId(type === 'stockist' ? D.stockist.get(party)!.mrId : D.doctor.get(party)!.mrId);
+      const b = D.batch.get(sp.get('batch') ?? '');
+      if (b) { setRows([{ key: rk++, productId: b.productId, batchId: b.id, qty: Math.min(b.hqQty, Number(sp.get('qty') ?? 50)), disc: Number(sp.get('disc') ?? 0) }]); setStep(1); }
+    }
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   const pendingForParty = db.orders.filter((o) => o.status === 'pending' && o.partyId === partyId);

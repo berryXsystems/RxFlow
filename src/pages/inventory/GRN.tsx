@@ -24,7 +24,8 @@ export default function GRN() {
   const [openId, setOpenId] = useOpenParam();
   const [open, setOpen] = React.useState(sp.get('new') === '1');
   const low = db.products.filter((p) => (D.hqStock.get(p.id) ?? 0) < p.reorderLevel * 1.5).slice(0, 3);
-  const [lines, setLines] = React.useState<Line[]>(low.length ? low.map((p) => ({ productId: p.id, qty: Math.ceil((p.reorderLevel * 2) / 50) * 50 })) : [{ productId: 'p1', qty: 500 }]);
+  const pre = sp.get('lines')?.split(',').map((x) => { const [productId, q] = x.split(':'); return { productId: productId!, qty: Number(q) }; }).filter((l) => D.product.has(l.productId) && l.qty > 0);
+  const [lines, setLines] = React.useState<Line[]>(pre?.length ? pre : low.length ? low.map((p) => ({ productId: p.id, qty: Math.ceil((p.reorderLevel * 2) / 50) * 50 })) : [{ productId: 'p1', qty: 500 }]);
   const [supInv, setSupInv] = React.useState(`ZF/26/${4200 + db.grns.length * 7}`);
   const rows = db.grns.filter((g) => inRange(g.date, r.from, r.to)).slice().reverse();
   const cols: Col<G>[] = [
@@ -35,7 +36,7 @@ export default function GRN() {
     { key: 'units', header: 'Units', align: 'right', value: (g) => g.items.reduce((a, x) => a + x.qty, 0), render: (g) => num(g.items.reduce((a, x) => a + x.qty, 0)) },
     { key: 'val', header: 'Value incl. GST', align: 'right', value: (g) => g.value, render: (g) => <b>{rupee(g.value)}</b> },
   ];
-  const close = () => { setOpen(false); sp.delete('new'); setSp(sp, { replace: true }); };
+  const close = () => { setOpen(false); sp.delete('new'); sp.delete('lines'); setSp(sp, { replace: true }); };
   const save = () => {
     const items = lines.filter((l) => l.qty > 0).map((l, i) => {
       const p = D.product.get(l.productId)!;
