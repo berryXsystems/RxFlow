@@ -52,7 +52,7 @@ export default function FieldLive() {
     <>
       <PageHeader crumb="Field Force / Live today" title="What are my MRs doing today?" sub={`${db.mrs.length} MRs across 5 HQs · live from the CBO app`} right={<DateRangeControl />} />
       <KpiGrid min={190}>
-        <Kpi label="MRs active" value={`${activeIds.size} / ${db.mrs.length}`} note={notStarted ? `${notStarted} not started yet` : 'all MRs in the field'} tone={notStarted ? 'amber' : 'green'} onClick={() => nav('/field/performance')} />
+        <Kpi label="MRs active" value={`${activeIds.size} / ${db.mrs.length}`} note={notStarted ? `${notStarted} not started today` : 'all MRs in the field'} tone={notStarted ? 'amber' : 'green'} onClick={() => nav('/field/performance')} />
         <Kpi label="Doctor visits" value={num(vis.length)} note={planned ? `of ${num(Math.max(planned, vis.length))} planned` : delta(vis.length, prevVis.length).text} tone="green" onClick={() => nav('/field/dcr')} />
         <Kpi label="Sales logged" value={lakh(logged)} note={r.key === 'all' ? 'in CBO' : d.text} tone={d.up || r.key === 'all' ? 'green' : 'red'} onClick={() => nav('/sales/secondary')} />
         <Kpi label="New doctors added" value={String(D.pendingDoctors)} note="waiting for HQ approval" tone="blue" onClick={() => nav('/field/approvals')} />
