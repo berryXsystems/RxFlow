@@ -35,6 +35,11 @@ export const SCREENS: Record<string, L> = {
   '/inventory/grn': lazy(() => import('./pages/inventory/GRN')),
   '/inventory/adjustments': lazy(() => import('./pages/inventory/Adjustments')),
   '/inventory/ledger': lazy(() => import('./pages/inventory/Ledger')),
+  '/stockists': lazy(() => import('./pages/stockists/Overview')),
+  '/stockists/list': lazy(() => import('./pages/stockists/List')),
+  '/stockists/stock': lazy(() => import('./pages/stockists/Stock')),
+  '/stockists/statements': lazy(() => import('./pages/stockists/Statements')),
+  '/stockists/reconciliation': lazy(() => import('./pages/stockists/Reconciliation')),
 };
 export const EXTRA: Record<string, L> = {
   '/sales/new': lazy(() => import('./pages/sales/NewBill')),
