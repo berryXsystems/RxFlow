@@ -166,7 +166,7 @@ function GlobalSearch() {
   return (
     <Popover.Root open={open && results.length > 0} onOpenChange={setOpen}>
       <Popover.Anchor asChild>
-        <label className="flex flex-[0_1_420px] items-center gap-2 rounded-xl bg-field px-3.5 py-[11px] text-sm text-ink-muted">
+        <label className="flex min-w-0 flex-[1_1_auto] items-center gap-2 rounded-xl bg-field sm:flex-[0_1_420px] px-3.5 py-[11px] text-sm text-ink-muted">
           <Search size={16} aria-hidden />
           <input aria-label="Search" value={q} onChange={(e) => { setQ(e.target.value); setOpen(true); }} onFocus={() => setOpen(true)} placeholder="Search bills, products, parties, doctors…" className="w-full border-0 bg-transparent text-ink outline-none" />
         </label>
@@ -210,9 +210,9 @@ export function TopHeader() {
   const D = useD();
   const n = D.pendingOrders + D.pendingDoctors;
   return (
-    <header className="no-print flex flex-wrap items-center justify-between gap-3 border-b border-line bg-white px-4 py-4 sm:px-10">
+    <header className="no-print flex items-center justify-between gap-3 border-b border-line bg-white px-4 py-4 sm:px-10">
       <GlobalSearch />
-      <div className="flex items-center gap-3">
+      <div className="flex flex-none items-center gap-3">
         <span className="hidden sm:inline-flex"><BerryBadge /></span>
         <button type="button" aria-label={`Notifications: ${n}`} onClick={() => navigate('/home/attention')} className="relative flex h-11 w-11 items-center justify-center rounded-xl border border-line bg-white text-ink-2 hover:border-teal">
           <Bell size={18} />

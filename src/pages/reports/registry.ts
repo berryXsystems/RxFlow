@@ -27,9 +27,10 @@ const sorted = (rows: Row[], k: string) => rows.sort((a, b) => (b[k] as number) 
 export const REPORTS: Report[] = [
   // ---------- Sales (9)
   { id: 'mr-sales', cat: 'Sales', name: 'MR-wise sales', desc: 'Sales credited to each MR vs target', build: (db, D, from, to) => {
-    const rows = db.mrs.map((x) => ({ mr: x.name, hq: x.hq, sales: inv(db, from, to).filter((i) => i.mrId === x.id).reduce((a, i) => a + i.total, 0), target: x.target } as Row));
+    const days = Math.round((parseISO(to).getTime() - parseISO(from).getTime()) / 864e5) + 1;
+    const rows = db.mrs.map((x) => { const since = x.joined > from ? x.joined : from; const d = Math.min(days, Math.round((parseISO(to).getTime() - parseISO(since).getTime()) / 864e5) + 1); return { mr: x.name, hq: x.hq, sales: inv(db, from, to).filter((i) => i.mrId === x.id).reduce((a, i) => a + i.total, 0), target: Math.round((x.target * Math.max(1, d)) / 30 / 1000) * 1000 } as Row; });
     rows.forEach((r) => (r.pct = r.target ? Math.round(((r.sales as number) / (r.target as number)) * 100) : 0)); void D;
-    return { cols: [t('MR', 'mr'), t('HQ', 'hq'), m('Sales (incl. GST)', 'sales'), m('Target', 'target'), { header: 'Achieved', value: (r) => r.pct!, align: 'right', pct: true }], rows: sorted(rows, 'sales') };
+    return { cols: [t('MR', 'mr'), t('HQ', 'hq'), m('Sales (incl. GST)', 'sales'), m('Target (for period)', 'target'), { header: 'Achieved', value: (r) => r.pct!, align: 'right', pct: true }], rows: sorted(rows, 'sales') };
   } },
   { id: 'product-sales', cat: 'Sales', name: 'Product-wise sales', desc: 'Units and value by product', build: (db, D, from, to) => {
     const rows = group(inv(db, from, to).flatMap((i) => i.items), (it) => it.productId, (r, it) => { add(r, 'units', it.qty); add(r, 'value', it.qty * it.rate * (1 - it.disc / 100) * (1 + (D.product.get(it.productId)?.gst ?? 12) / 100)); }, (k) => ({ product: D.product.get(k)?.name ?? k, cat: D.product.get(k)?.category ?? '' }));
