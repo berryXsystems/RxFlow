@@ -4,7 +4,7 @@ import { AppShell } from './components/AppShell';
 import { Placeholder } from './components/Placeholder';
 import { Skeleton } from './components/ui';
 import { AREAS, fullPath } from './nav';
-import { SCREENS, EXTRA } from './screens';
+import { SCREENS, EXTRA, BARE } from './screens';
 import Login from './pages/Login';
 import { useUI } from './store/ui';
 
@@ -26,6 +26,7 @@ export default function App() {
     <Routes>
       <Route path="/" element={<Navigate to={loggedIn ? '/home' : '/login'} replace />} />
       <Route path="/login" element={<Login />} />
+      {Object.entries(BARE).map(([p, C]) => <Route key={p} path={p} element={<Suspense fallback={null}><C /></Suspense>} />)}
       {MRApp && <Route path="/mr-app/*" element={<Suspense fallback={null}><MRApp /></Suspense>} />}
       <Route element={<AppShell />}>
         {routes.map((p) => {
