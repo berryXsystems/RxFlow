@@ -7,6 +7,7 @@ import { AREAS, fullPath } from './nav';
 import { SCREENS, EXTRA, BARE, prefetchScreens } from './screens';
 import Login from './pages/Login';
 import { useUI } from './store/ui';
+import { Tour } from './components/Tour';
 
 function Loading() {
   return (
@@ -24,6 +25,8 @@ export default function App() {
   const routes = AREAS.flatMap((a) => a.items.filter((it) => !it.external).map((it) => fullPath(a, it)));
   const MRApp = EXTRA['/mr-app'];
   return (
+    <>
+    <Tour />
     <Routes>
       <Route path="/" element={<Navigate to={loggedIn ? '/home' : '/login'} replace />} />
       <Route path="/login" element={<Login />} />
@@ -39,5 +42,6 @@ export default function App() {
         <Route path="*" element={<Navigate to="/home" replace />} />
       </Route>
     </Routes>
+    </>
   );
 }

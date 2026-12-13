@@ -82,7 +82,7 @@ export default function NewBill() {
 
   React.useEffect(() => {
     const o = sp.get('order');
-    if (o) return loadOrders(o.split(','));
+    if (o) { loadOrders(o.split(',')); const st = Number(sp.get('step')); if (st > 1) setTimeout(() => setStep(st), 0); return; }
     const party = sp.get('party');
     if (party && (D.stockist.has(party) || D.doctor.has(party))) {
       const type = D.stockist.has(party) ? 'stockist' : 'doctor';
