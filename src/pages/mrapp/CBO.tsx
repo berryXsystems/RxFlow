@@ -221,8 +221,8 @@ function LogSale({ mrId, doctorId, back, push, preset, offline }: P & { doctorId
                   <button type="button" aria-label="Remove" onClick={() => setLines(lines.filter((_, j) => j !== i))} className="ml-1 text-ink-muted hover:text-red"><X size={14} /></button>
                 </span>
               </div>
-              <div className="mt-1.5 flex justify-between text-ink-muted">
-                <span>PTS ₹{p.pts} · PTR ₹{p.ptr} · disc <select aria-label="Discount" value={l.disc} onChange={(e) => setLines(lines.map((x, j) => (j === i ? { ...x, disc: Number(e.target.value) } : x)))} className="bg-transparent font-semibold text-ink">{[0, 2, 5, 8, 10].map((v) => <option key={v} value={v}>{v}%</option>)}</select></span>
+              <div className="mt-1.5 flex items-center justify-between gap-1 whitespace-nowrap text-[12px] text-ink-muted">
+                <span><span className="text-[11px]">PTS ₹{p.pts}</span> · PTR ₹{p.ptr} · disc <select aria-label="Discount" value={l.disc} onChange={(e) => setLines(lines.map((x, j) => (j === i ? { ...x, disc: Number(e.target.value) } : x)))} className="bg-transparent font-semibold text-ink">{[0, 2, 5, 8, 10].map((v) => <option key={v} value={v}>{v}%</option>)}</select></span>
                 <span className="font-semibold text-ink">{rupee(val(l))}</span>
               </div>
               {mode === 'via' && <div className={cn('mt-1 text-[11px]', l.qty > (stock[l.productId] ?? 0) ? 'font-semibold text-red' : 'text-ink-muted')}>{num(stock[l.productId] ?? 0)} at this stockist</div>}
