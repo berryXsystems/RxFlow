@@ -57,6 +57,7 @@ export const SCREENS: Record<string, L> = {
   '/field/approvals': lazy(() => import('./pages/field/Approvals')),
 };
 export const EXTRA: Record<string, L> = {
+  '/mr-app': lazy(() => import('./pages/mrapp/MRApp')),
   '/sales/new': lazy(() => import('./pages/sales/NewBill')),
   '/sales/confirmed/:id': lazy(() => import('./pages/sales/BillConfirmed')),
 };
