@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>RxFlow demo design flow</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 1800px; height: 2480px; box-sizing: border-box; background: #F4F8F8; padding: 64px 72px; font-family: Inter, system-ui, sans-serif; color: #0F1F2E; display: flex; flex-direction: column; gap: 48px">
+
+<div style="display: flex; justify-content: space-between; align-items: flex-end">
+<div>
+<div style="font-size: 14px; font-weight: 700; color: #0F766E; letter-spacing: 1.5px; text-transform: uppercase">RxFlow · demo design flow</div>
+<h1 style="margin: 10px 0 0; font-family: Sora, Inter, sans-serif; font-size: 52px; letter-spacing: -1.5px; line-height: 1.05">Every screen, how people move, and how data flows</h1>
+<p style="margin: 14px 0 0; font-size: 19px; color: #4A5B6A; max-width: 1000px">12 areas and 64 screens. Every area has its own sub-dashboard with a side menu, so no page tries to show everything at once.</p>
+</div>
+<div style="background: #111111; color: #C9A227; border-radius: 999px; padding: 10px 18px; font-weight: 700; font-size: 14px">Powered by BerryX Systems</div>
+</div>
+
+<section style="display: flex; flex-direction: column; gap: 18px">
+<h2 style="margin: 0; font-family: Sora, Inter, sans-serif; font-size: 26px">1 · How a visitor enters the demo</h2>
+<div style="display: flex; align-items: center; gap: 18px">
+<div style="background: #FFFFFF; border: 1px solid #DCE7E6; border-radius: 18px; padding: 20px 22px; width: 260px"><div style="font-size: 13px; color: #4A5B6A">berryxsystems.com</div><div style="font-weight: 700; font-size: 18px; margin-top: 4px">"Try RxFlow demo" button</div></div>
+<div style="font-size: 28px; color: #0F766E">→</div>
+<div style="background: #0F766E; color: #FFFFFF; border-radius: 18px; padding: 20px 22px; width: 260px"><div style="font-size: 13px; color: #CCFBF1">Screen</div><div style="font-weight: 700; font-size: 18px; margin-top: 4px">Login &amp; role picker</div><div style="font-size: 13px; color: #D5F5EF; margin-top: 4px">No sign-up · guided tour offered</div></div>
+<div style="font-size: 28px; color: #0F766E">→</div>
+<div style="display: flex; flex-direction: column; gap: 10px; flex: 1">
+<div style="display: flex; align-items: center; gap: 14px; background: #FFFFFF; border: 1px solid #DCE7E6; border-radius: 14px; padding: 14px 18px"><b style="width: 170px">Admin / Owner</b><span style="color: #4A5B6A">→ Command Center → all 11 web areas</span></div>
+<div style="display: flex; align-items: center; gap: 14px; background: #FFFFFF; border: 1px solid #DCE7E6; border-radius: 14px; padding: 14px 18px"><b style="width: 170px">Sales Manager</b><span style="color: #4A5B6A">→ Command Center → Sales, Stockists, Field Force, Doctors, Reports</span></div>
+<div style="display: flex; align-items: center; gap: 14px; background: #FFFFFF; border: 1px solid #DCE7E6; border-radius: 14px; padding: 14px 18px"><b style="width: 170px">Medical Rep (MR)</b><span style="color: #4A5B6A">→ CBO mobile app (phone view): plan, visits, sales, new doctors</span></div>
+</div>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 18px">
+<h2 style="margin: 0; font-family: Sora, Inter, sans-serif; font-size: 26px">2 · Screen map: 12 areas, 64 screens</h2>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px">
+
+<div style="background: #FFFFFF; border-radius: 18px; border-top: 5px solid #0F766E; padding: 20px 22px; box-shadow: 0 2px 10px rgba(15,31,46,.05)"><div style="font-family: Sora, Inter, sans-serif; font-weight: 700; font-size: 19px">Command Center</div><div style="font-size: 13px; color: #0F766E; margin: 4px 0 12px">How is the business doing?</div><div style="font-size: 14px; line-height: 1.9; color: #334452">Business overview<br>Date range: 7D · 15D · 1M · 2M · Since start · Custom<br>What happened in this period<br>Needs attention</div></div>
+
+<div style="background: #FFFFFF; border-radius: 18px; border-top: 5px solid #0F766E; padding: 20px 22px; box-shadow: 0 2px 10px rgba(15,31,46,.05)"><div style="font-family: Sora, Inter, sans-serif; font-weight: 700; font-size: 19px">Sales &amp; Billing</div><div style="font-size: 13px; color: #0F766E; margin: 4px 0 12px">What did we sell, and what's left to bill?</div><div style="font-size: 14px; line-height: 1.9; color: #334452">Overview (live sales-flow pipeline)<br>Invoices<br>New bill (4 steps)<br>Orders to bill<br>Daily secondary sales<br>Sales returns<br>Credit / debit notes<br>Challans &amp; samples<br>E-way bills</div></div>
+
+<div style="background: #FFFFFF; border-radius: 18px; border-top: 5px solid #0F766E; padding: 20px 22px; box-shadow: 0 2px 10px rgba(15,31,46,.05)"><div style="font-family: Sora, Inter, sans-serif; font-weight: 700; font-size: 19px">Stockists &amp; Distribution</div><div style="font-size: 13px; color: #0F766E; margin: 4px 0 12px">Which stockists are performing?</div><div style="font-size: 14px; line-height: 1.9; color: #334452">Overview &amp; leaderboard<br>Stockist list &amp; profile<br>Stock at stockists<br>Month-end statements<br>Secondary sales reconciliation</div></div>
+
+<div style="background: #FFFFFF; border-radius: 18px; border-top: 5px solid #0F766E; padding: 20px 22px; box-shadow: 0 2px 10px rgba(15,31,46,.05)"><div style="font-family: Sora, Inter, sans-serif; font-weight: 700; font-size: 19px">Inventory</div><div style="font-size: 13px; color: #0F766E; margin: 4px 0 12px">What's running out or expiring?</div><div style="font-size: 14px; line-height: 1.9; color: #334452">Overview (stock health)<br>Stock by product<br>Batches &amp; expiry<br>Purchases / GRN from manufacturer<br>Stock adjustments<br>Stock movement ledger</div></div>
+
+<div style="background: #FFFFFF; border-radius: 18px; border-top: 5px solid #0369A1; padding: 20px 22px; box-shadow: 0 2px 10px rgba(15,31,46,.05)"><div style="font-family: Sora, Inter, sans-serif; font-weight: 700; font-size: 19px">Field Force</div><div style="font-size: 13px; color: #0369A1; margin: 4px 0 12px">What are my MRs doing today?</div><div style="font-size: 14px; line-height: 1.9; color: #334452">Live map<br>Tour plans<br>DCR &amp; visits<br>MR performance &amp; targets<br>MR app preview (opens CBO)</div></div>
+
+<div style="background: #FFFFFF; border-radius: 18px; border-top: 5px solid #0369A1; padding: 20px 22px; box-shadow: 0 2px 10px rgba(15,31,46,.05)"><div style="font-family: Sora, Inter, sans-serif; font-weight: 700; font-size: 19px">Doctors</div><div style="font-size: 13px; color: #0369A1; margin: 4px 0 12px">Which doctors drive sales?</div><div style="font-size: 14px; line-height: 1.9; color: #334452">Doctor directory<br>Pending approvals<br>Coverage &amp; visit frequency<br>Doctor-wise sales</div></div>
+
+<div style="background: #FFFFFF; border-radius: 18px; border-top: 5px solid #0369A1; padding: 20px 22px; box-shadow: 0 2px 10px rgba(15,31,46,.05)"><div style="font-family: Sora, Inter, sans-serif; font-weight: 700; font-size: 19px">Accounts &amp; Receivables</div><div style="font-size: 13px; color: #0369A1; margin: 4px 0 12px">Who owes us, and for how long?</div><div style="font-size: 14px; line-height: 1.9; color: #334452">Overview<br>Party ledger<br>Receipts (Cheque · NEFT · UPI)<br>Outstanding &amp; ageing<br>Supplier payments<br>GST export for CA</div></div>
+
+<div style="background: #FFFFFF; border-radius: 18px; border-top: 5px solid #0369A1; padding: 20px 22px; box-shadow: 0 2px 10px rgba(15,31,46,.05)"><div style="font-family: Sora, Inter, sans-serif; font-weight: 700; font-size: 19px">Reports</div><div style="font-size: 13px; color: #0369A1; margin: 4px 0 12px">Give me the numbers, exported.</div><div style="font-size: 14px; line-height: 1.9; color: #334452">Report library<br>Sales (product · HQ · MR · stockist · doctor)<br>Stock &amp; expiry<br>Field force<br>Accounts &amp; GST<br>Scheduled reports<br>Custom report builder</div></div>
+
+<div style="background: #FFFFFF; border-radius: 18px; border-top: 5px solid #7C5CC4; padding: 20px 22px; box-shadow: 0 2px 10px rgba(15,31,46,.05)"><div style="font-family: Sora, Inter, sans-serif; font-weight: 700; font-size: 19px">Insights</div><div style="font-size: 13px; color: #6B46C1; margin: 4px 0 12px">What should I do next?</div><div style="font-size: 14px; line-height: 1.9; color: #334452">Smart suggestions<br>Reorder planner<br>Expiry push plan<br>Collection priorities</div></div>
+
+<div style="background: #FFFFFF; border-radius: 18px; border-top: 5px solid #475569; padding: 20px 22px; box-shadow: 0 2px 10px rgba(15,31,46,.05)"><div style="font-family: Sora, Inter, sans-serif; font-weight: 700; font-size: 19px">Audit</div><div style="font-size: 13px; color: #475569; margin: 4px 0 12px">Who changed what, and when?</div><div style="font-size: 14px; line-height: 1.9; color: #334452">Audit log<br>Data changes (before → after)<br>Login history<br>Approval history<br>Exports &amp; downloads</div></div>
+
+<div style="background: #FFFFFF; border-radius: 18px; border-top: 5px solid #475569; padding: 20px 22px; box-shadow: 0 2px 10px rgba(15,31,46,.05)"><div style="font-family: Sora, Inter, sans-serif; font-weight: 700; font-size: 19px">Masters &amp; Settings</div><div style="font-size: 13px; color: #475569; margin: 4px 0 12px">Set up the business once.</div><div style="font-size: 14px; line-height: 1.9; color: #334452">Products &amp; pricing (PTS · PTR · MRP · GST)<br>Employees &amp; HQs<br>Manufacturer<br>Users &amp; roles<br>Company &amp; invoice settings</div></div>
+
+<div style="background: #0B3B37; color: #FFFFFF; border-radius: 18px; border-top: 5px solid #CCFBF1; padding: 20px 22px"><div style="font-family: Sora, Inter, sans-serif; font-weight: 700; font-size: 19px">CBO · MR mobile app</div><div style="font-size: 13px; color: #CCFBF1; margin: 4px 0 12px">Shown in phone frames</div><div style="font-size: 14px; line-height: 1.9; color: #D5F5EF">Today's plan<br>Log visit: Sale · No sale · Gift · Visit<br>Add doctor (HQ approval)<br>My sales &amp; targets<br>Offline &amp; sync status</div></div>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 18px">
+<h2 style="margin: 0; font-family: Sora, Inter, sans-serif; font-size: 26px">3 · Every area works the same way</h2>
+<div style="display: flex; align-items: stretch; gap: 16px">
+<div style="flex: 1; background: #FFFFFF; border-radius: 18px; padding: 20px"><div style="font-size: 13px; color: #0F766E; font-weight: 700">LEFT</div><div style="font-weight: 700; font-size: 17px; margin-top: 4px">Icon rail + area menu</div><div style="font-size: 14px; color: #4A5B6A; margin-top: 6px">Slim dark rail for the 11 areas; each area opens its own side menu of sub-screens</div></div>
+<div style="align-self: center; font-size: 24px; color: #0F766E">→</div>
+<div style="flex: 1; background: #FFFFFF; border-radius: 18px; padding: 20px"><div style="font-size: 13px; color: #0F766E; font-weight: 700">OVERVIEW</div><div style="font-weight: 700; font-size: 17px; margin-top: 4px">One question, max 4 numbers</div><div style="font-size: 14px; color: #4A5B6A; margin-top: 6px">Plus one chart and the same date-range control everywhere</div></div>
+<div style="align-self: center; font-size: 24px; color: #0F766E">→</div>
+<div style="flex: 1; background: #FFFFFF; border-radius: 18px; padding: 20px"><div style="font-size: 13px; color: #0F766E; font-weight: 700">LIST</div><div style="font-weight: 700; font-size: 17px; margin-top: 4px">Search, filter, export</div><div style="font-size: 14px; color: #4A5B6A; margin-top: 6px">Clean table; Excel and PDF export on every list</div></div>
+<div style="align-self: center; font-size: 24px; color: #0F766E">→</div>
+<div style="flex: 1; background: #FFFFFF; border-radius: 18px; padding: 20px"><div style="font-size: 13px; color: #0F766E; font-weight: 700">DETAIL</div><div style="font-weight: 700; font-size: 17px; margin-top: 4px">Side drawer</div><div style="font-size: 14px; color: #4A5B6A; margin-top: 6px">Record, history and actions; you never lose your place</div></div>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: Sora, Inter, sans-serif; font-size: 26px">4 · How data flows (what the demo proves)</h2>
+<div style="background: #FFFFFF; border-radius: 18px; padding: 20px 24px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 15px">
+<b style="width: 220px; color: #0F766E">A · Bill to a stockist</b>
+<span style="background: #E6F4F1; border-radius: 10px; padding: 9px 14px">New bill (party, batch, GST)</span>→<span style="background: #FDECEC; border-radius: 10px; padding: 9px 14px">HQ stock −</span>→<span style="background: #E8F6EE; border-radius: 10px; padding: 9px 14px">Stockist stock +</span>→<span style="background: #EAF4FB; border-radius: 10px; padding: 9px 14px">Party outstanding +</span>→<span style="background: #EAF4FB; border-radius: 10px; padding: 9px 14px">MR sales credit +</span>→<span style="background: #F1F5F8; border-radius: 10px; padding: 9px 14px">Audit entry</span>
+</div>
+<div style="background: #FFFFFF; border-radius: 18px; padding: 20px 24px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 15px">
+<b style="width: 220px; color: #0F766E">B · Doctor sale, HQ direct</b>
+<span style="background: #E6F4F1; border-radius: 10px; padding: 9px 14px">MR logs sale in CBO</span>→<span style="background: #FDF6EC; border-radius: 10px; padding: 9px 14px">Appears in Orders to bill</span>→<span style="background: #E6F4F1; border-radius: 10px; padding: 9px 14px">Office raises invoice</span>→<span style="background: #FDECEC; border-radius: 10px; padding: 9px 14px">HQ stock −</span>→<span style="background: #EAF4FB; border-radius: 10px; padding: 9px 14px">Doctor &amp; MR sales +</span>
+</div>
+<div style="background: #FFFFFF; border-radius: 18px; padding: 20px 24px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 15px">
+<b style="width: 220px; color: #0F766E">C · Doctor sale via stockist</b>
+<span style="background: #E6F4F1; border-radius: 10px; padding: 9px 14px">MR logs sale in CBO</span>→<span style="background: #E6F4F1; border-radius: 10px; padding: 9px 14px">Saved as Daily secondary</span>→<span style="background: #FDECEC; border-radius: 10px; padding: 9px 14px">Stockist stock −</span>→<span style="background: #EAF4FB; border-radius: 10px; padding: 9px 14px">Doctor &amp; MR sales +</span>→<span style="background: #F1F5F8; border-radius: 10px; padding: 9px 14px">Month-end statement reconciles</span>
+</div>
+</section>
+
+<section style="display: flex; gap: 12px; flex-wrap: wrap">
+<span style="background: #0F766E; color: #FFFFFF; border-radius: 999px; padding: 10px 18px; font-weight: 600">One question per screen</span>
+<span style="background: #0F766E; color: #FFFFFF; border-radius: 999px; padding: 10px 18px; font-weight: 600">Max 4 numbers per view</span>
+<span style="background: #0F766E; color: #FFFFFF; border-radius: 999px; padding: 10px 18px; font-weight: 600">Details in side drawers</span>
+<span style="background: #0F766E; color: #FFFFFF; border-radius: 999px; padding: 10px 18px; font-weight: 600">Same date-range control everywhere</span>
+<span style="background: #111111; color: #C9A227; border-radius: 999px; padding: 10px 18px; font-weight: 600">Gold only for BerryX</span>
+</section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1800,"height":2480}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

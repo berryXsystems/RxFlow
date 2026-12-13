@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>RxFlow login and role picker</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap">
+<style>
+body{margin:0}
+a{color:#0369A1}a:hover{color:#0F766E}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #0F1F2E; background: #F6F9FB; min-height: 100vh; display: flex; flex-wrap: wrap">
+
+<section style="flex: 1 1 520px; box-sizing: border-box; background: #0F766E; color: #FFFFFF; padding: 56px 64px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; align-items: center; gap: 12px">
+<svg width="44" height="44" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#FFFFFF"/><rect x="7" y="13" width="22" height="10" rx="5" fill="none" stroke="#0F766E" stroke-width="2" transform="rotate(-30 18 18)"/><path d="M18 11.5v13" stroke="#14B8A6" stroke-width="2" transform="rotate(-30 18 18)"/></svg>
+<div style="font-family: Sora, Inter, sans-serif; font-weight: 800; font-size: 26px; letter-spacing: -0.4px">RxFlow</div>
+</div>
+<div style="max-width: 520px">
+<h1 style="margin: 0; font-family: Sora, Inter, sans-serif; font-size: 44px; line-height: 1.12; letter-spacing: -1px">Billing, stock, stockists, doctors and field force — in one flow.</h1>
+<p style="margin: 18px 0 0; font-size: 17px; line-height: 1.55; color: #D5F5EF">One platform for pharma companies, built to replace separate billing software, accounts books and MR tracking apps.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 480px">
+<div style="display: flex; gap: 12px; align-items: flex-start"><span style="width: 28px; height: 28px; border-radius: 8px; background: rgba(255,255,255,.14); display: flex; align-items: center; justify-content: center; flex: none"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.5" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span><span style="font-size: 15px; line-height: 1.5"><b>Bill once, everything updates</b> — stock, stockist ledgers and receivables move together.</span></div>
+<div style="display: flex; gap: 12px; align-items: flex-start"><span style="width: 28px; height: 28px; border-radius: 8px; background: rgba(255,255,255,.14); display: flex; align-items: center; justify-content: center; flex: none"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.5" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span><span style="font-size: 15px; line-height: 1.5"><b>CBO app for MRs</b> — day plans, doctor visits, gifts and sales, even offline.</span></div>
+<div style="display: flex; gap: 12px; align-items: flex-start"><span style="width: 28px; height: 28px; border-radius: 8px; background: rgba(255,255,255,.14); display: flex; align-items: center; justify-content: center; flex: none"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.5" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span><span style="font-size: 15px; line-height: 1.5"><b>Smart insights</b> — reorder, expiry and collection alerts before they cost you.</span></div>
+</div>
+<div style="margin-top: auto; font-size: 13px; color: #B7E9DF">This demo uses sample data for a fictional company.</div>
+</section>
+
+<section style="flex: 1 1 520px; box-sizing: border-box; padding: 56px 64px; display: flex; flex-direction: column; justify-content: center; gap: 28px">
+<div>
+<h2 style="margin: 0; font-family: Sora, Inter, sans-serif; font-size: 30px; letter-spacing: -0.5px">Explore the demo</h2>
+<p style="margin: 8px 0 0; font-size: 16px; color: #5B6B7A">Choose a role to start. No sign-up needed.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 520px">
+<a href="Main.dc.html" style="display: flex; gap: 16px; align-items: center; background: #FFFFFF; border: 2px solid #0F766E; border-radius: 16px; padding: 18px 20px; text-decoration: none; color: #0F1F2E; box-shadow: 0 6px 20px rgba(15,118,110,.12)"><span style="width: 48px; height: 48px; border-radius: 14px; background: #E6F4F1; color: #0F766E; display: flex; align-items: center; justify-content: center; flex: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span style="flex: 1"><span style="display: block; font-weight: 700; font-size: 17px">Admin / Owner</span><span style="font-size: 14px; color: #5B6B7A">Full view: billing, stock, accounts, insights</span></span><span style="color: #0F766E; font-weight: 700">→</span></a>
+<a href="Billing.dc.html" style="display: flex; gap: 16px; align-items: center; background: #FFFFFF; border: 1px solid #E3EBF0; border-radius: 16px; padding: 18px 20px; text-decoration: none; color: #0F1F2E"><span style="width: 48px; height: 48px; border-radius: 14px; background: #EAF4FB; color: #0369A1; display: flex; align-items: center; justify-content: center; flex: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 5-6"/></svg></span><span style="flex: 1"><span style="display: block; font-weight: 700; font-size: 17px">Sales Manager</span><span style="font-size: 14px; color: #5B6B7A">Team targets, stockists and doctor coverage</span></span><span style="color: #0369A1; font-weight: 700">→</span></a>
+<a href="MRApp.dc.html" style="display: flex; gap: 16px; align-items: center; background: #FFFFFF; border: 1px solid #E3EBF0; border-radius: 16px; padding: 18px 20px; text-decoration: none; color: #0F1F2E"><span style="width: 48px; height: 48px; border-radius: 14px; background: #FDF6EC; color: #B45309; display: flex; align-items: center; justify-content: center; flex: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span><span style="flex: 1"><span style="display: block; font-weight: 700; font-size: 17px">Medical Rep (MR)</span><span style="font-size: 14px; color: #5B6B7A">Opens the CBO mobile app view</span></span><span style="color: #B45309; font-weight: 700">→</span></a>
+</div>
+<button style="align-self: flex-start; border: 0; background: transparent; color: #0F766E; font: inherit; font-weight: 600; font-size: 15px; padding: 10px 0">▶ Take the 2-minute guided tour</button>
+<div style="display: inline-flex; align-self: flex-start; align-items: center; gap: 10px; background: #111111; border-radius: 999px; padding: 8px 16px 8px 10px">
+<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8" fill="none" stroke="#C9A227" stroke-width="2"/><path d="M9 10l6 6M15 10l-6 6" stroke="#C9A227" stroke-width="2"/><path d="M12 5c1-2 3-3 5-3" stroke="#C9A227" stroke-width="2" fill="none"/></svg>
+<span style="font-size: 13px; color: #BDBDBD">Powered by <b style="color: #C9A227">BerryX Systems</b></span>
+</div>
+</section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

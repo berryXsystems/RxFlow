@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>RxFlow Sales and Billing overview</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap">
+<style>
+body{margin:0}
+a{color:#0369A1}a:hover{color:#0F766E}
+.ri:hover{background:rgba(255,255,255,.08);color:#FFFFFF}
+.sn:hover{background:#EEF5F4;color:#0F766E}
+.cd{transition:transform .15s,box-shadow .15s}.cd:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(15,31,46,.10)}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #0F1F2E; background: #F4F8F8; min-height: 100vh; font-variant-numeric: tabular-nums">
+
+<div style="background: #072B28; color: #CCFBF1; font-size: 13px; padding: 8px 20px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: center">
+<span>You're exploring a live demo with sample data</span>
+<a href="https://www.berryxsystems.com/" style="color: #072B28; background: #CCFBF1; padding: 4px 12px; border-radius: 999px; font-weight: 600; text-decoration: none">Book a demo</a>
+</div>
+
+<div style="display: flex">
+<nav aria-label="Main" style="flex: 0 0 84px; box-sizing: border-box; background: #0B3B37; padding: 18px 10px; display: flex; flex-direction: column; align-items: center; gap: 4px; min-height: 100vh">
+<svg width="40" height="40" viewBox="0 0 36 36" aria-label="RxFlow" role="img" style="margin-bottom: 14px"><rect width="36" height="36" rx="11" fill="#14B8A6"/><rect x="7" y="13" width="22" height="10" rx="5" fill="none" stroke="#FFFFFF" stroke-width="2.2" transform="rotate(-30 18 18)"/><path d="M18 11.5v13" stroke="#FFFFFF" stroke-width="2.2" transform="rotate(-30 18 18)"/></svg>
+<a class="ri" href="Main.dc.html" style="width: 64px; padding: 9px 0 7px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; font-size: 10px; font-weight: 600; color: #A7CFC9"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Home</a>
+<a class="ri" href="Billing.dc.html" style="width: 64px; padding: 9px 0 7px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; font-size: 10px; font-weight: 600; background: #13544E; color: #FFFFFF"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2Z"/><path d="M9 8h6M9 12h6"/></svg>Sales</a>
+<a class="ri" href="#" style="width: 64px; padding: 9px 0 7px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; font-size: 10px; font-weight: 600; color: #A7CFC9"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 6h12v10H2zM14 10h4l4 3v3h-8"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>Stockists</a>
+<a class="ri" href="#" style="width: 64px; padding: 9px 0 7px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; font-size: 10px; font-weight: 600; color: #A7CFC9"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 8 12 3 3 8v8l9 5 9-5Z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg>Inventory</a>
+<a class="ri" href="FieldForce.dc.html" style="width: 64px; padding: 9px 0 7px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; font-size: 10px; font-weight: 600; color: #A7CFC9"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>Field</a>
+<a class="ri" href="#" style="width: 64px; padding: 9px 0 7px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; font-size: 10px; font-weight: 600; color: #A7CFC9"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3v6a4 4 0 0 0 8 0V3"/><path d="M10 13v3a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="12" r="2"/></svg>Doctors</a>
+<a class="ri" href="#" style="width: 64px; padding: 9px 0 7px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; font-size: 10px; font-weight: 600; color: #A7CFC9"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M16 14h2"/></svg>Accounts</a>
+<a class="ri" href="Reports.dc.html" style="width: 64px; padding: 9px 0 7px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; font-size: 10px; font-weight: 600; color: #A7CFC9"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M2 20h20"/></svg>Reports</a>
+<a class="ri" href="#" style="width: 64px; padding: 9px 0 7px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; font-size: 10px; font-weight: 600; color: #A7CFC9"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l1.8 4.7 4.7 1.8-4.7 1.8L12 16l-1.8-4.7-4.7-1.8 4.7-1.8Z"/></svg>Insights</a>
+<a class="ri" href="Audit.dc.html" style="width: 64px; padding: 9px 0 7px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; font-size: 10px; font-weight: 600; color: #A7CFC9"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6Z"/><path d="m9 12 2 2 4-4"/></svg>Audit</a>
+<a class="ri" href="#" style="width: 64px; padding: 9px 0 7px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; font-size: 10px; font-weight: 600; color: #A7CFC9; margin-top: auto"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg>Settings</a>
+</nav>
+
+<div style="flex: 1 1 auto; min-width: 0; display: flex; flex-wrap: wrap">
+<aside aria-label="Sales and Billing menu" style="flex: 1 1 230px; box-sizing: border-box; background: #FFFFFF; border-right: 1px solid #E3EBF0; padding: 28px 16px; display: flex; flex-direction: column; gap: 6px">
+<div style="padding: 0 10px 14px"><div style="font-family: Sora, Inter, sans-serif; font-size: 20px; font-weight: 700">Sales &amp; Billing</div><div style="font-size: 13px; color: #5B6B7A; margin-top: 4px">Bills, orders and secondary sales</div></div>
+<a href="BillFlow.dc.html" style="display: block; text-align: center; background: #0F766E; color: #FFFFFF; border-radius: 12px; padding: 12px; font-weight: 600; font-size: 14px; text-decoration: none; margin: 0 4px 14px">+ New bill</a>
+<a class="sn" href="Billing.dc.html" style="padding: 10px 12px; border-radius: 10px; font-size: 14px; text-decoration: none; background: #E6F4F1; color: #0F766E; font-weight: 600">Overview</a>
+<a class="sn" href="#" style="padding: 10px 12px; border-radius: 10px; font-size: 14px; text-decoration: none; color: #334452">Invoices</a>
+<a class="sn" href="#" style="padding: 10px 12px; border-radius: 10px; font-size: 14px; text-decoration: none; color: #334452; display: flex; justify-content: space-between">Orders to bill <span style="background: #FDF6EC; color: #B45309; border-radius: 99px; padding: 1px 8px; font-size: 12px; font-weight: 700">9</span></a>
+<a class="sn" href="#" style="padding: 10px 12px; border-radius: 10px; font-size: 14px; text-decoration: none; color: #334452">Daily secondary sales</a>
+<a class="sn" href="#" style="padding: 10px 12px; border-radius: 10px; font-size: 14px; text-decoration: none; color: #334452">Sales returns</a>
+<a class="sn" href="#" style="padding: 10px 12px; border-radius: 10px; font-size: 14px; text-decoration: none; color: #334452">Credit / debit notes</a>
+<a class="sn" href="#" style="padding: 10px 12px; border-radius: 10px; font-size: 14px; text-decoration: none; color: #334452">Challans &amp; samples</a>
+<a class="sn" href="#" style="padding: 10px 12px; border-radius: 10px; font-size: 14px; text-decoration: none; color: #334452">E-way bills</a>
+<div style="height: 1px; background: #E3EBF0; margin: 10px 8px"></div>
+<a class="sn" href="Reports.dc.html" style="padding: 10px 12px; border-radius: 10px; font-size: 14px; text-decoration: none; color: #334452">Sales reports ↗</a>
+</aside>
+
+<main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 36px 40px; display: flex; flex-direction: column; gap: 26px; max-width: 1100px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; justify-content: space-between">
+<div>
+<div style="font-size: 13px; color: #5B6B7A">Sales &amp; Billing / Overview</div>
+<h1 style="margin: 6px 0 0; font-family: Sora, Inter, sans-serif; font-size: 32px; letter-spacing: -1px">How sales flowed this month</h1>
+<div style="font-size: 15px; color: #5B6B7A; margin-top: 6px">From the MR's order to the invoice, the stock and the MR's credit, in one chain</div>
+</div>
+<div style="display: flex; background: #FFFFFF; border: 1px solid #E3EBF0; border-radius: 14px; padding: 5px; gap: 2px; font-size: 14px; font-weight: 600">
+<span style="padding: 9px 13px; color: #334452">7D</span><span style="padding: 9px 13px; color: #334452">15D</span><span style="padding: 9px 13px; background: #0F766E; color: #FFFFFF; border-radius: 10px">1M</span><span style="padding: 9px 13px; color: #334452">2M</span><span style="padding: 9px 13px; color: #334452">Since start</span><span style="padding: 9px 13px; color: #334452">Custom ▾</span>
+</div>
+</div>
+
+<section style="background: #FFFFFF; border-radius: 22px; padding: 26px; box-shadow: 0 1px 2px rgba(15,31,46,.05)">
+<div style="font-size: 13px; font-weight: 700; color: #0F766E; letter-spacing: 1px; text-transform: uppercase">Primary sales: HQ → stockists</div>
+<div style="display: flex; flex-wrap: wrap; align-items: stretch; gap: 10px; margin-top: 16px">
+<div class="cd" style="flex: 1 1 140px; background: #F4F8F8; border-radius: 16px; padding: 16px"><div style="font-size: 12px; color: #5B6B7A; font-weight: 600">1 · MR orders</div><div style="font-family: Sora, Inter, sans-serif; font-size: 26px; font-weight: 700; margin-top: 8px">312</div><div style="font-size: 13px; color: #5B6B7A">logged in CBO app</div></div>
+<div style="align-self: center; color: #0F766E; font-size: 20px">›</div>
+<div class="cd" style="flex: 1 1 140px; background: #FDF6EC; border-radius: 16px; padding: 16px"><div style="font-size: 12px; color: #B45309; font-weight: 600">2 · Orders to bill</div><div style="font-family: Sora, Inter, sans-serif; font-size: 26px; font-weight: 700; margin-top: 8px">9</div><div style="font-size: 13px; color: #5B6B7A">waiting for office</div></div>
+<div style="align-self: center; color: #0F766E; font-size: 20px">›</div>
+<div class="cd" style="flex: 1 1 140px; background: #F4F8F8; border-radius: 16px; padding: 16px"><div style="font-size: 12px; color: #5B6B7A; font-weight: 600">3 · Invoices</div><div style="font-family: Sora, Inter, sans-serif; font-size: 26px; font-weight: 700; margin-top: 8px">214</div><div style="font-size: 13px; color: #5B6B7A">₹48.6 L incl. GST</div></div>
+<div style="align-self: center; color: #0F766E; font-size: 20px">›</div>
+<div class="cd" style="flex: 1 1 140px; background: #F4F8F8; border-radius: 16px; padding: 16px"><div style="font-size: 12px; color: #5B6B7A; font-weight: 600">4 · Stock moved</div><div style="font-family: Sora, Inter, sans-serif; font-size: 26px; font-weight: 700; margin-top: 8px">18,420</div><div style="font-size: 13px; color: #5B6B7A">units, HQ → 12 stockists</div></div>
+<div style="align-self: center; color: #0F766E; font-size: 20px">›</div>
+<div class="cd" style="flex: 1 1 140px; background: #0F766E; color: #FFFFFF; border-radius: 16px; padding: 16px"><div style="font-size: 12px; color: #CCFBF1; font-weight: 600">5 · Credited to MRs</div><div style="font-family: Sora, Inter, sans-serif; font-size: 26px; font-weight: 700; margin-top: 8px">₹48.6 L</div><div style="font-size: 13px; color: #D5F5EF">across 15 MRs</div></div>
+</div>
+<div style="height: 1px; background: #E3EBF0; margin: 22px 0"></div>
+<div style="font-size: 13px; font-weight: 700; color: #0369A1; letter-spacing: 1px; text-transform: uppercase">Secondary sales: stockists → doctors</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 14px; font-size: 14px">
+<span style="background: #EAF4FB; border-radius: 10px; padding: 10px 14px"><b>1,184</b> sales logged by MRs via stockist</span><span style="color: #0369A1">›</span>
+<span style="background: #EAF4FB; border-radius: 10px; padding: 10px 14px">Stockist stock <b>−14,960</b> units</span><span style="color: #0369A1">›</span>
+<span style="background: #EAF4FB; border-radius: 10px; padding: 10px 14px">Secondary sales <b>₹36.2 L</b></span><span style="color: #0369A1">›</span>
+<span style="background: #EAF4FB; border-radius: 10px; padding: 10px 14px"><b>9 of 12</b> month-end statements settled</span>
+</div>
+</section>
+
+<div style="display: flex; flex-wrap: wrap; gap: 18px">
+<section style="flex: 3 1 380px; min-width: 0; background: #FFFFFF; border-radius: 22px; padding: 24px; box-shadow: 0 1px 2px rgba(15,31,46,.05)">
+<div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px"><h2 style="margin: 0; font-family: Sora, Inter, sans-serif; font-size: 18px">Primary vs secondary</h2><span style="font-size: 13px; color: #5B6B7A"><span style="color: #0F766E">■</span> Primary <span style="color: #7DD3FC; margin-left: 8px">■</span> Secondary</span></div>
+<div style="height: 190px; display: flex; align-items: flex-end; gap: 22px; margin-top: 20px; border-bottom: 1px solid #E3EBF0">
+<div style="flex: 1; display: flex; gap: 5px; align-items: flex-end; height: 100%"><div style="flex: 1; height: 58%; background: #0F766E; border-radius: 8px 8px 3px 3px"></div><div style="flex: 1; height: 44%; background: #7DD3FC; border-radius: 8px 8px 3px 3px"></div></div>
+<div style="flex: 1; display: flex; gap: 5px; align-items: flex-end; height: 100%"><div style="flex: 1; height: 64%; background: #0F766E; border-radius: 8px 8px 3px 3px"></div><div style="flex: 1; height: 49%; background: #7DD3FC; border-radius: 8px 8px 3px 3px"></div></div>
+<div style="flex: 1; display: flex; gap: 5px; align-items: flex-end; height: 100%"><div style="flex: 1; height: 61%; background: #0F766E; border-radius: 8px 8px 3px 3px"></div><div style="flex: 1; height: 47%; background: #7DD3FC; border-radius: 8px 8px 3px 3px"></div></div>
+<div style="flex: 1; display: flex; gap: 5px; align-items: flex-end; height: 100%"><div style="flex: 1; height: 72%; background: #0F766E; border-radius: 8px 8px 3px 3px"></div><div style="flex: 1; height: 53%; background: #7DD3FC; border-radius: 8px 8px 3px 3px"></div></div>
+<div style="flex: 1; display: flex; gap: 5px; align-items: flex-end; height: 100%"><div style="flex: 1; height: 82%; background: #0F766E; border-radius: 8px 8px 3px 3px"></div><div style="flex: 1; height: 60%; background: #7DD3FC; border-radius: 8px 8px 3px 3px"></div></div>
+</div>
+<div style="display: flex; gap: 22px; margin-top: 10px; font-size: 12px; color: #5B6B7A; text-align: center"><span style="flex: 1">14 Nov</span><span style="flex: 1">21 Nov</span><span style="flex: 1">28 Nov</span><span style="flex: 1">5 Dec</span><span style="flex: 1">12 Dec</span></div>
+</section>
+<section style="flex: 2 1 280px; min-width: 0; background: #FFFFFF; border-radius: 22px; padding: 24px; box-shadow: 0 1px 2px rgba(15,31,46,.05); display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-family: Sora, Inter, sans-serif; font-size: 18px">Top products</h2>
+<div style="font-size: 14px"><div style="display: flex; justify-content: space-between"><span>Cefora 200 Tab</span><b>₹9.8 L</b></div><div style="height: 6px; background: #EEF2F5; border-radius: 6px; margin-top: 6px"><div style="width: 100%; height: 6px; background: #0F766E; border-radius: 6px"></div></div></div>
+<div style="font-size: 14px"><div style="display: flex; justify-content: space-between"><span>Pantozen 40 Tab</span><b>₹7.1 L</b></div><div style="height: 6px; background: #EEF2F5; border-radius: 6px; margin-top: 6px"><div style="width: 72%; height: 6px; background: #0F766E; border-radius: 6px"></div></div></div>
+<div style="font-size: 14px"><div style="display: flex; justify-content: space-between"><span>Dextro-Plus Syrup</span><b>₹5.6 L</b></div><div style="height: 6px; background: #EEF2F5; border-radius: 6px; margin-top: 6px"><div style="width: 57%; height: 6px; background: #0F766E; border-radius: 6px"></div></div></div>
+<div style="font-size: 14px"><div style="display: flex; justify-content: space-between"><span>Calvita-D3 Cap</span><b>₹4.9 L</b></div><div style="height: 6px; background: #EEF2F5; border-radius: 6px; margin-top: 6px"><div style="width: 50%; height: 6px; background: #0F766E; border-radius: 6px"></div></div></div>
+<a href="Reports.dc.html" style="font-size: 14px; font-weight: 600; text-decoration: none; margin-top: 4px">See full product report →</a>
+</section>
+</div>
+</main>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1040}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

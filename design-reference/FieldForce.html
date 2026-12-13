@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>RxFlow Field Force</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap">
+<style>
+body{margin:0}
+a{color:#0369A1}a:hover{color:#0F766E}
+.ri:hover{background:rgba(255,255,255,.08);color:#FFFFFF}
+.sn:hover{background:#EEF5F4;color:#0F766E}
+.t{border-collapse:separate;border-spacing:0;overflow:clip}
+.t tbody tr:last-child td,.t tbody tr:last-child th{border-bottom:0}
+.t tbody tr:hover td,.t tbody tr:hover th{background:#F8FBFB}
+.cd{transition:transform .15s,box-shadow .15s}.cd:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(15,31,46,.10)}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #0F1F2E; background: #F4F8F8; min-height: 100vh; font-variant-numeric: tabular-nums">
+
+<div style="background: #072B28; color: #CCFBF1; font-size: 13px; padding: 8px 20px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: center">
+<span>You're exploring a live demo with sample data</span>
+<a href="https://www.berryxsystems.com/" style="color: #072B28; background: #CCFBF1; padding: 4px 12px; border-radius: 999px; font-weight: 600; text-decoration: none">Book a demo</a>
+</div>
+
+<div style="display: flex">
+<nav aria-label="Main" style="flex: 0 0 84px; box-sizing: border-box; background: #0B3B37; padding: 18px 10px; display: flex; flex-direction: column; align-items: center; gap: 4px; min-height: 100vh">
+<svg width="40" height="40" viewBox="0 0 36 36" aria-label="RxFlow" role="img" style="margin-bottom: 14px"><rect width="36" height="36" rx="11" fill="#14B8A6"/><rect x="7" y="13" width="22" height="10" rx="5" fill="none" stroke="#FFFFFF" stroke-width="2.2" transform="rotate(-30 18 18)"/><path d="M18 11.5v13" stroke="#FFFFFF" stroke-width="2.2" transform="rotate(-30 18 18)"/></svg>
+<a class="ri" href="Main.dc.html" style="width: 64px; padding: 9px 0 7px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; font-size: 10px; font-weight: 600; color: #A7CFC9"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Home</a>
+<a class="ri" href="Billing.dc.html" style="width: 64px; padding: 9px 0 7px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; font-size: 10px; font-weight: 600; color: #A7CFC9"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2Z"/><path d="M9 8h6M9 12h6"/></svg>Sales</a>
+<a class="ri" href="#" style="width: 64px; padding: 9px 0 7px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; font-size: 10px; font-weight: 600; color: #A7CFC9"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 6h12v10H2zM14 10h4l4 3v3h-8"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>Stockists</a>
+<a class="ri" href="#" style="width: 64px; padding: 9px 0 7px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; font-size: 10px; font-weight: 600; color: #A7CFC9"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 8 12 3 3 8v8l9 5 9-5Z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg>Inventory</a>
+<a class="ri" href="FieldForce.dc.html" style="width: 64px; padding: 9px 0 7px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; font-size: 10px; font-weight: 600; background: #13544E; color: #FFFFFF"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>Field</a>
+<a class="ri" href="#" style="width: 64px; padding: 9px 0 7px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; font-size: 10px; font-weight: 600; color: #A7CFC9"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3v6a4 4 0 0 0 8 0V3"/><path d="M10 13v3a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="12" r="2"/></svg>Doctors</a>
+<a class="ri" href="#" style="width: 64px; padding: 9px 0 7px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; font-size: 10px; font-weight: 600; color: #A7CFC9"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M16 14h2"/></svg>Accounts</a>
+<a class="ri" href="Reports.dc.html" style="width: 64px; padding: 9px 0 7px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; font-size: 10px; font-weight: 600; color: #A7CFC9"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M2 20h20"/></svg>Reports</a>
+<a class="ri" href="#" style="width: 64px; padding: 9px 0 7px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; font-size: 10px; font-weight: 600; color: #A7CFC9"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l1.8 4.7 4.7 1.8-4.7 1.8L12 16l-1.8-4.7-4.7-1.8 4.7-1.8Z"/></svg>Insights</a>
+<a class="ri" href="Audit.dc.html" style="width: 64px; padding: 9px 0 7px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; font-size: 10px; font-weight: 600; color: #A7CFC9"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6Z"/><path d="m9 12 2 2 4-4"/></svg>Audit</a>
+<a class="ri" href="#" style="width: 64px; padding: 9px 0 7px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; font-size: 10px; font-weight: 600; color: #A7CFC9; margin-top: auto"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg>Settings</a>
+</nav>
+
+<div style="flex: 1 1 auto; min-width: 0; display: flex; flex-wrap: wrap">
+<aside aria-label="Field Force menu" style="flex: 1 1 230px; box-sizing: border-box; background: #FFFFFF; border-right: 1px solid #E3EBF0; padding: 28px 16px; display: flex; flex-direction: column; gap: 6px">
+<div style="padding: 0 10px 14px"><div style="font-family: Sora, Inter, sans-serif; font-size: 20px; font-weight: 700">Field Force</div><div style="font-size: 13px; color: #5B6B7A; margin-top: 4px">MRs, tour plans and visits</div></div>
+<a href="#" style="display: block; text-align: center; background: #0F766E; color: #FFFFFF; border-radius: 12px; padding: 12px; font-weight: 600; font-size: 14px; text-decoration: none; margin: 0 4px 14px">+ New tour plan</a>
+<a class="sn" href="FieldForce.dc.html" style="padding: 10px 12px; border-radius: 10px; font-size: 14px; text-decoration: none; background: #E6F4F1; color: #0F766E; font-weight: 600">Live today</a>
+<a class="sn" href="#" style="padding: 10px 12px; border-radius: 10px; font-size: 14px; text-decoration: none; color: #334452">Tour plans</a>
+<a class="sn" href="#" style="padding: 10px 12px; border-radius: 10px; font-size: 14px; text-decoration: none; color: #334452">DCR &amp; visits</a>
+<a class="sn" href="#" style="padding: 10px 12px; border-radius: 10px; font-size: 14px; text-decoration: none; color: #334452">MR performance &amp; targets</a>
+<a class="sn" href="#" style="padding: 10px 12px; border-radius: 10px; font-size: 14px; text-decoration: none; color: #334452; display: flex; justify-content: space-between">Doctor approvals <span style="background: #EAF4FB; color: #0369A1; border-radius: 99px; padding: 1px 8px; font-size: 12px; font-weight: 700">11</span></a>
+<div style="height: 1px; background: #E3EBF0; margin: 10px 8px"></div>
+<a class="sn" href="MRApp.dc.html" style="padding: 10px 12px; border-radius: 10px; font-size: 14px; text-decoration: none; color: #334452">MR app (CBO) ↗</a>
+</aside>
+
+<main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 36px 40px; display: flex; flex-direction: column; gap: 24px; max-width: 1100px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; justify-content: space-between">
+<div>
+<div style="font-size: 13px; color: #5B6B7A">Field Force / Live today</div>
+<h1 style="margin: 6px 0 0; font-family: Sora, Inter, sans-serif; font-size: 32px; letter-spacing: -1px">What are my MRs doing today?</h1>
+<div style="font-size: 15px; color: #5B6B7A; margin-top: 6px">15 MRs across 5 HQs · live from the CBO app</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; background: #FFFFFF; border: 1px solid #E3EBF0; border-radius: 14px; padding: 5px; gap: 2px; font-size: 14px; font-weight: 600">
+<span style="padding: 9px 13px; color: #334452">7D</span><span style="padding: 9px 13px; color: #334452">15D</span><span style="padding: 9px 13px; background: #0F766E; color: #FFFFFF; border-radius: 10px">1M</span><span style="padding: 9px 13px; color: #334452">2M</span><span style="padding: 9px 13px; color: #334452">Since start</span><span style="padding: 9px 13px; color: #334452">Custom ▾</span>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px">
+<div class="cd" style="background: #FFFFFF; border-radius: 20px; padding: 20px 22px; box-shadow: 0 1px 2px rgba(15,31,46,.05)"><div style="font-size: 14px; color: #5B6B7A; font-weight: 500">MRs active</div><div style="font-family: Sora, Inter, sans-serif; font-size: 30px; font-weight: 700; letter-spacing: -1px; margin-top: 8px">13 / 15</div><div style="font-size: 13px; color: #B45309; font-weight: 600; margin-top: 6px">2 not started yet</div></div><div class="cd" style="background: #FFFFFF; border-radius: 20px; padding: 20px 22px; box-shadow: 0 1px 2px rgba(15,31,46,.05)"><div style="font-size: 14px; color: #5B6B7A; font-weight: 500">Doctor visits</div><div style="font-family: Sora, Inter, sans-serif; font-size: 30px; font-weight: 700; letter-spacing: -1px; margin-top: 8px">142</div><div style="font-size: 13px; color: #15803D; font-weight: 600; margin-top: 6px">of 158 planned</div></div><div class="cd" style="background: #FFFFFF; border-radius: 20px; padding: 20px 22px; box-shadow: 0 1px 2px rgba(15,31,46,.05)"><div style="font-size: 14px; color: #5B6B7A; font-weight: 500">Sales logged</div><div style="font-family: Sora, Inter, sans-serif; font-size: 30px; font-weight: 700; letter-spacing: -1px; margin-top: 8px">₹2.1 L</div><div style="font-size: 13px; color: #15803D; font-weight: 600; margin-top: 6px">▲ 9% vs last Sunday</div></div><div class="cd" style="background: #FFFFFF; border-radius: 20px; padding: 20px 22px; box-shadow: 0 1px 2px rgba(15,31,46,.05)"><div style="font-size: 14px; color: #5B6B7A; font-weight: 500">New doctors added</div><div style="font-family: Sora, Inter, sans-serif; font-size: 30px; font-weight: 700; letter-spacing: -1px; margin-top: 8px">4</div><div style="font-size: 13px; color: #0369A1; font-weight: 600; margin-top: 6px">waiting for HQ approval</div></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 18px">
+<section style="flex: 3 1 360px; min-width: 0; background: #FFFFFF; border-radius: 22px; padding: 22px; box-shadow: 0 1px 2px rgba(15,31,46,.05)">
+<div style="display: flex; justify-content: space-between; align-items: baseline"><h2 style="margin: 0; font-family: Sora, Inter, sans-serif; font-size: 18px">Live map</h2><span style="font-size: 13px; color: #15803D; font-weight: 600">● Updated 1 min ago</span></div>
+<svg viewBox="0 0 420 220" style="width: 100%; height: auto; margin-top: 12px; background: #F1F8F7; border-radius: 14px" role="img" aria-label="Map with MRs in Lucknow, Kanpur, Varanasi, Prayagraj and one idle MR in Gorakhpur">
+<path d="M40 70 C80 30 160 40 210 50 C260 30 330 40 380 80 C400 120 370 170 320 180 C260 200 200 190 150 185 C100 190 50 160 40 120 Z" fill="#DDF2EE" stroke="#A7D8CF" stroke-width="2"/>
+<g font-family="Inter, sans-serif" font-size="11" fill="#334452">
+<circle cx="190" cy="95" r="14" fill="#0F766E" opacity=".18"/><circle cx="190" cy="95" r="6" fill="#0F766E"/><text x="202" y="92">Lucknow · 4</text>
+<circle cx="140" cy="120" r="6" fill="#0F766E"/><text x="70" y="140">Kanpur · 3</text>
+<circle cx="300" cy="150" r="6" fill="#0F766E"/><text x="312" y="154">Varanasi · 3</text>
+<circle cx="245" cy="165" r="6" fill="#0369A1"/><text x="196" y="188">Prayagraj · 2</text>
+<circle cx="330" cy="85" r="6" fill="#B91C1C"/><text x="290" y="70">Gorakhpur · idle</text>
+</g></svg>
+</section>
+<section style="flex: 2 1 240px; min-width: 0; background: #FFFFFF; border-radius: 22px; padding: 22px; box-shadow: 0 1px 2px rgba(15,31,46,.05); display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-family: Sora, Inter, sans-serif; font-size: 18px">Visit outcomes</h2>
+<div style="font-size: 14px"><div style="display: flex; justify-content: space-between"><span>Sale</span><b>58</b></div><div style="height: 8px; background: #EEF2F5; border-radius: 8px; margin-top: 6px"><div style="width: 41%; height: 8px; background: #0F766E; border-radius: 8px"></div></div></div><div style="font-size: 14px"><div style="display: flex; justify-content: space-between"><span>Visit only</span><b>49</b></div><div style="height: 8px; background: #EEF2F5; border-radius: 8px; margin-top: 6px"><div style="width: 35%; height: 8px; background: #0369A1; border-radius: 8px"></div></div></div><div style="font-size: 14px"><div style="display: flex; justify-content: space-between"><span>Gift given</span><b>18</b></div><div style="height: 8px; background: #EEF2F5; border-radius: 8px; margin-top: 6px"><div style="width: 13%; height: 8px; background: #B45309; border-radius: 8px"></div></div></div><div style="font-size: 14px"><div style="display: flex; justify-content: space-between"><span>No sale</span><b>17</b></div><div style="height: 8px; background: #EEF2F5; border-radius: 8px; margin-top: 6px"><div style="width: 12%; height: 8px; background: #94A3B8; border-radius: 8px"></div></div></div>
+<a href="MRApp.dc.html" style="margin-top: auto; display: flex; align-items: center; gap: 10px; background: #0B3B37; color: #FFFFFF; border-radius: 14px; padding: 12px 14px; text-decoration: none; font-size: 14px; font-weight: 600"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><span style="flex: 1">See what MRs see in CBO</span>→</a>
+</section>
+</div>
+<section style="background: #FFFFFF; border-radius: 22px; box-shadow: 0 1px 2px rgba(15,31,46,.05)">
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 18px 20px"><h2 style="margin: 0; font-family: Sora, Inter, sans-serif; font-size: 18px">MRs today</h2><span style="font-size: 13px; color: #5B6B7A">Sales include bills credited to the MR</span></div>
+<div style="overflow-x: auto"><table class="t" style="width: 100%; font-size: 14px; min-width: 600px">
+<thead><tr><th scope="col" style="width: 24%; text-align: left; font-size: 12px; font-weight: 600; color: #5B6B7A; text-transform: uppercase; letter-spacing: .4px; padding: 11px 14px; background: #F6F9FB; border-bottom: 1px solid #E3EBF0; padding-left: 20px">MR</th><th scope="col" style="width: 16%; text-align: left; font-size: 12px; font-weight: 600; color: #5B6B7A; text-transform: uppercase; letter-spacing: .4px; padding: 11px 14px; background: #F6F9FB; border-bottom: 1px solid #E3EBF0">HQ</th><th scope="col" style="width: 18%; text-align: left; font-size: 12px; font-weight: 600; color: #5B6B7A; text-transform: uppercase; letter-spacing: .4px; padding: 11px 14px; background: #F6F9FB; border-bottom: 1px solid #E3EBF0">Visits done</th><th scope="col" style="width: 16%; text-align: left; font-size: 12px; font-weight: 600; color: #5B6B7A; text-transform: uppercase; letter-spacing: .4px; padding: 11px 14px; background: #F6F9FB; border-bottom: 1px solid #E3EBF0; text-align: right">Sales today</th><th scope="col" style="width: 26%; text-align: left; font-size: 12px; font-weight: 600; color: #5B6B7A; text-transform: uppercase; letter-spacing: .4px; padding: 11px 14px; background: #F6F9FB; border-bottom: 1px solid #E3EBF0">Month target</th></tr></thead>
+<tbody><tr><th scope="row" style="text-align: left; font-weight: 600; padding: 13px 14px 13px 20px; border-bottom: 1px solid #EEF2F5">Rahul Mishra</th><td style="padding: 13px 14px; border-bottom: 1px solid #EEF2F5; color: #5B6B7A">Lucknow</td><td style="padding: 13px 14px; border-bottom: 1px solid #EEF2F5">11 / 12</td><td style="padding: 13px 14px; border-bottom: 1px solid #EEF2F5; text-align: right; font-weight: 600">₹28,400</td><td style="padding: 13px 14px; border-bottom: 1px solid #EEF2F5"><div style="display: flex; align-items: center; gap: 8px"><div style="flex: 1; height: 6px; background: #EEF2F5; border-radius: 6px"><div style="width: 81%; height: 6px; background: #0F766E; border-radius: 6px"></div></div><span style="font-size: 13px; font-weight: 600">81%</span></div></td></tr><tr><th scope="row" style="text-align: left; font-weight: 600; padding: 13px 14px 13px 20px; border-bottom: 1px solid #EEF2F5">Pooja Singh</th><td style="padding: 13px 14px; border-bottom: 1px solid #EEF2F5; color: #5B6B7A">Kanpur</td><td style="padding: 13px 14px; border-bottom: 1px solid #EEF2F5">9 / 10</td><td style="padding: 13px 14px; border-bottom: 1px solid #EEF2F5; text-align: right; font-weight: 600">₹21,150</td><td style="padding: 13px 14px; border-bottom: 1px solid #EEF2F5"><div style="display: flex; align-items: center; gap: 8px"><div style="flex: 1; height: 6px; background: #EEF2F5; border-radius: 6px"><div style="width: 74%; height: 6px; background: #0F766E; border-radius: 6px"></div></div><span style="font-size: 13px; font-weight: 600">74%</span></div></td></tr><tr><th scope="row" style="text-align: left; font-weight: 600; padding: 13px 14px 13px 20px; border-bottom: 1px solid #EEF2F5">Neha Gupta</th><td style="padding: 13px 14px; border-bottom: 1px solid #EEF2F5; color: #5B6B7A">Prayagraj</td><td style="padding: 13px 14px; border-bottom: 1px solid #EEF2F5">9 / 9</td><td style="padding: 13px 14px; border-bottom: 1px solid #EEF2F5; text-align: right; font-weight: 600">₹18,300</td><td style="padding: 13px 14px; border-bottom: 1px solid #EEF2F5"><div style="display: flex; align-items: center; gap: 8px"><div style="flex: 1; height: 6px; background: #EEF2F5; border-radius: 6px"><div style="width: 69%; height: 6px; background: #0F766E; border-radius: 6px"></div></div><span style="font-size: 13px; font-weight: 600">69%</span></div></td></tr><tr><th scope="row" style="text-align: left; font-weight: 600; padding: 13px 14px 13px 20px; border-bottom: 1px solid #EEF2F5">Amit Yadav</th><td style="padding: 13px 14px; border-bottom: 1px solid #EEF2F5; color: #5B6B7A">Varanasi</td><td style="padding: 13px 14px; border-bottom: 1px solid #EEF2F5">6 / 11</td><td style="padding: 13px 14px; border-bottom: 1px solid #EEF2F5; text-align: right; font-weight: 600">₹9,800</td><td style="padding: 13px 14px; border-bottom: 1px solid #EEF2F5"><div style="display: flex; align-items: center; gap: 8px"><div style="flex: 1; height: 6px; background: #EEF2F5; border-radius: 6px"><div style="width: 52%; height: 6px; background: #0F766E; border-radius: 6px"></div></div><span style="font-size: 13px; font-weight: 600">52%</span></div></td></tr><tr><th scope="row" style="text-align: left; font-weight: 600; padding: 13px 14px 13px 20px; border-bottom: 1px solid #EEF2F5">Sanjay Tiwari</th><td style="padding: 13px 14px; border-bottom: 1px solid #EEF2F5; color: #5B6B7A">Gorakhpur</td><td style="padding: 13px 14px; border-bottom: 1px solid #EEF2F5"><span style="background: #FDECEC; color: #B91C1C; font-size: 12px; font-weight: 600; padding: 3px 9px; border-radius: 99px">Not started</span></td><td style="padding: 13px 14px; border-bottom: 1px solid #EEF2F5; text-align: right; color: #5B6B7A">—</td><td style="padding: 13px 14px; border-bottom: 1px solid #EEF2F5"><span style="font-size: 13px; color: #5B6B7A">44%</span></td></tr></tbody></table></div>
+</section>
+</main>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1100}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

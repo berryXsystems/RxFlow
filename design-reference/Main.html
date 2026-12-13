@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>RxFlow Command Center</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap">
+<style>
+body{margin:0}
+a{color:#0369A1}a:hover{color:#0F766E}
+.ri:hover{background:rgba(255,255,255,.08);color:#FFFFFF}
+.cd{transition:transform .15s,box-shadow .15s}.cd:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(15,31,46,.10)}
+.seg:hover{color:#0F766E}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #0F1F2E; background: #F4F8F8; min-height: 100vh; font-variant-numeric: tabular-nums">
+
+<div style="background: #072B28; color: #CCFBF1; font-size: 13px; padding: 8px 20px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: center">
+<span>You're exploring a live demo with sample data</span>
+<a href="https://www.berryxsystems.com/" style="color: #072B28; background: #CCFBF1; padding: 4px 12px; border-radius: 999px; font-weight: 600; text-decoration: none">Book a demo</a>
+</div>
+
+<div style="display: flex">
+<nav aria-label="Main" style="flex: 0 0 84px; box-sizing: border-box; background: #0B3B37; padding: 18px 10px; display: flex; flex-direction: column; align-items: center; gap: 4px; min-height: 100vh">
+<svg width="40" height="40" viewBox="0 0 36 36" aria-label="RxFlow" role="img" style="margin-bottom: 14px"><rect width="36" height="36" rx="11" fill="#14B8A6"/><rect x="7" y="13" width="22" height="10" rx="5" fill="none" stroke="#FFFFFF" stroke-width="2.2" transform="rotate(-30 18 18)"/><path d="M18 11.5v13" stroke="#FFFFFF" stroke-width="2.2" transform="rotate(-30 18 18)"/></svg>
+<a class="ri" href="Main.dc.html" style="width: 64px; padding: 9px 0 7px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; font-size: 10px; font-weight: 600; background: #13544E; color: #FFFFFF"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Home</a>
+<a class="ri" href="Billing.dc.html" style="width: 64px; padding: 9px 0 7px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; font-size: 10px; font-weight: 600; color: #A7CFC9"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2Z"/><path d="M9 8h6M9 12h6"/></svg>Sales</a>
+<a class="ri" href="#" style="width: 64px; padding: 9px 0 7px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; font-size: 10px; font-weight: 600; color: #A7CFC9"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 6h12v10H2zM14 10h4l4 3v3h-8"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>Stockists</a>
+<a class="ri" href="#" style="width: 64px; padding: 9px 0 7px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; font-size: 10px; font-weight: 600; color: #A7CFC9"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 8 12 3 3 8v8l9 5 9-5Z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg>Inventory</a>
+<a class="ri" href="FieldForce.dc.html" style="width: 64px; padding: 9px 0 7px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; font-size: 10px; font-weight: 600; color: #A7CFC9"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>Field</a>
+<a class="ri" href="#" style="width: 64px; padding: 9px 0 7px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; font-size: 10px; font-weight: 600; color: #A7CFC9"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3v6a4 4 0 0 0 8 0V3"/><path d="M10 13v3a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="12" r="2"/></svg>Doctors</a>
+<a class="ri" href="#" style="width: 64px; padding: 9px 0 7px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; font-size: 10px; font-weight: 600; color: #A7CFC9"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M16 14h2"/></svg>Accounts</a>
+<a class="ri" href="Reports.dc.html" style="width: 64px; padding: 9px 0 7px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; font-size: 10px; font-weight: 600; color: #A7CFC9"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M2 20h20"/></svg>Reports</a>
+<a class="ri" href="#" style="width: 64px; padding: 9px 0 7px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; font-size: 10px; font-weight: 600; color: #A7CFC9"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l1.8 4.7 4.7 1.8-4.7 1.8L12 16l-1.8-4.7-4.7-1.8 4.7-1.8Z"/></svg>Insights</a>
+<a class="ri" href="Audit.dc.html" style="width: 64px; padding: 9px 0 7px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; font-size: 10px; font-weight: 600; color: #A7CFC9"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6Z"/><path d="m9 12 2 2 4-4"/></svg>Audit</a>
+<a class="ri" href="#" style="width: 64px; padding: 9px 0 7px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; font-size: 10px; font-weight: 600; color: #A7CFC9; margin-top: auto"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg>Settings</a>
+</nav>
+
+<main style="flex: 1 1 auto; min-width: 0">
+<header style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; padding: 16px 40px; background: #FFFFFF; border-bottom: 1px solid #E3EBF0">
+<label style="display: flex; align-items: center; gap: 8px; background: #F1F5F8; border-radius: 12px; padding: 11px 14px; flex: 0 1 420px; color: #5B6B7A; font-size: 14px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input aria-label="Search" placeholder="Search bills, products, parties, doctors…" style="border: 0; background: transparent; outline: none; font: inherit; color: #0F1F2E; width: 100%"></label>
+<div style="display: flex; align-items: center; gap: 12px">
+<span style="background: #111111; color: #C9A227; border-radius: 999px; padding: 7px 14px; font-size: 12px; font-weight: 700">Powered by BerryX Systems</span>
+<button aria-label="Notifications" style="width: 44px; height: 44px; border: 1px solid #E3EBF0; background: #FFFFFF; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: #334452"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10 21a2 2 0 0 0 4 0"/></svg></button>
+<div style="width: 40px; height: 40px; border-radius: 999px; background: #0369A1; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px">AD</div>
+</div>
+</header>
+
+<div style="padding: 40px; display: flex; flex-direction: column; gap: 28px; max-width: 1240px; box-sizing: border-box">
+
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end; justify-content: space-between">
+<div>
+<div style="font-size: 14px; color: #5B6B7A; font-weight: 500">Sunday, 13 December 2026</div>
+<h1 style="margin: 6px 0 0; font-family: Sora, Inter, sans-serif; font-size: 38px; font-weight: 700; letter-spacing: -1.2px">Good evening, Admin</h1>
+<div style="font-size: 15px; color: #5B6B7A; margin-top: 8px">Showing <b style="color: #0F1F2E">{{range.label}}</b> · compared with the period before</div>
+</div>
+<div role="group" aria-label="Date range" style="display: flex; flex-wrap: wrap; background: #FFFFFF; border: 1px solid #E3EBF0; border-radius: 14px; padding: 5px; gap: 2px; box-shadow: 0 1px 2px rgba(15,31,46,.05)">
+<sc-for list="{{opts}}" as="o" hint-placeholder-count="6">
+<button class="seg" onClick="{{o.pick}}" style="border: 0; border-radius: 10px; padding: 10px 14px; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; background: {{o.bg}}; color: {{o.fg}}">{{o.label}}</button>
+</sc-for>
+</div>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px">
+<div class="cd" style="background: #FFFFFF; border-radius: 20px; padding: 22px 24px; box-shadow: 0 1px 2px rgba(15,31,46,.05)"><div style="font-size: 14px; color: #5B6B7A; font-weight: 500">Sales</div><div style="font-family: Sora, Inter, sans-serif; font-size: 34px; font-weight: 700; letter-spacing: -1px; margin-top: 10px">{{range.sales}}</div><div style="display: inline-block; margin-top: 10px; font-size: 13px; font-weight: 700; color: #15803D; background: #E8F6EE; padding: 3px 9px; border-radius: 99px">{{range.sd}}</div></div>
+<div class="cd" style="background: #FFFFFF; border-radius: 20px; padding: 22px 24px; box-shadow: 0 1px 2px rgba(15,31,46,.05)"><div style="font-size: 14px; color: #5B6B7A; font-weight: 500">Collections</div><div style="font-family: Sora, Inter, sans-serif; font-size: 34px; font-weight: 700; letter-spacing: -1px; margin-top: 10px">{{range.coll}}</div><div style="display: inline-block; margin-top: 10px; font-size: 13px; font-weight: 700; color: #15803D; background: #E8F6EE; padding: 3px 9px; border-radius: 99px">{{range.cd}}</div></div>
+<div class="cd" style="background: #FFFFFF; border-radius: 20px; padding: 22px 24px; box-shadow: 0 1px 2px rgba(15,31,46,.05)"><div style="font-size: 14px; color: #5B6B7A; font-weight: 500">Bills raised</div><div style="font-family: Sora, Inter, sans-serif; font-size: 34px; font-weight: 700; letter-spacing: -1px; margin-top: 10px">{{range.bills}}</div><div style="display: inline-block; margin-top: 10px; font-size: 13px; font-weight: 700; color: #15803D; background: #E8F6EE; padding: 3px 9px; border-radius: 99px">{{range.bd}}</div></div>
+<div class="cd" style="background: #FFFFFF; border-radius: 20px; padding: 22px 24px; box-shadow: 0 1px 2px rgba(15,31,46,.05)"><div style="font-size: 14px; color: #5B6B7A; font-weight: 500">Doctor visits</div><div style="font-family: Sora, Inter, sans-serif; font-size: 34px; font-weight: 700; letter-spacing: -1px; margin-top: 10px">{{range.visits}}</div><div style="display: inline-block; margin-top: 10px; font-size: 13px; font-weight: 700; color: #15803D; background: #E8F6EE; padding: 3px 9px; border-radius: 99px">{{range.vd}}</div></div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 18px">
+<section style="flex: 2 1 480px; min-width: 0; background: #FFFFFF; border-radius: 20px; padding: 24px 26px; box-shadow: 0 1px 2px rgba(15,31,46,.05)">
+<div style="display: flex; justify-content: space-between; align-items: baseline"><h2 style="margin: 0; font-family: Sora, Inter, sans-serif; font-size: 18px">Sales over time</h2><span style="font-size: 13px; color: #5B6B7A">incl. GST</span></div>
+<div style="height: 230px; display: flex; align-items: flex-end; gap: 14px; margin-top: 22px; border-bottom: 1px solid #E3EBF0">
+<sc-for list="{{bars}}" as="b" hint-placeholder-count="7">
+<div style="flex: 1; height: 100%; display: flex; flex-direction: column; justify-content: flex-end"><div style="height: {{b.h}}; background: {{b.c}}; border-radius: 10px 10px 4px 4px"></div></div>
+</sc-for>
+</div>
+<div style="display: flex; gap: 14px; margin-top: 10px">
+<sc-for list="{{bars}}" as="b" hint-placeholder-count="7">
+<div style="flex: 1; text-align: center; font-size: 12px; color: #5B6B7A">{{b.l}}</div>
+</sc-for>
+</div>
+</section>
+<section style="flex: 1 1 300px; min-width: 0; background: #0B3B37; color: #FFFFFF; border-radius: 20px; padding: 24px 26px; display: flex; flex-direction: column; gap: 18px">
+<h2 style="margin: 0; font-family: Sora, Inter, sans-serif; font-size: 18px">What happened in this period</h2>
+<sc-for list="{{range.ev}}" as="e" hint-placeholder-count="4">
+<div style="display: flex; align-items: baseline; gap: 14px; border-bottom: 1px solid rgba(255,255,255,.10); padding-bottom: 14px"><span style="font-family: Sora, Inter, sans-serif; font-size: 28px; font-weight: 700; color: #5EEAD4; min-width: 64px">{{e.n}}</span><span style="font-size: 15px; color: #D5F5EF">{{e.t}}</span></div>
+</sc-for>
+</section>
+</div>
+
+<div>
+<h2 style="margin: 0 0 14px; font-family: Sora, Inter, sans-serif; font-size: 18px">Needs your attention</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px">
+<a class="cd" href="#" style="background: #FFFFFF; border-radius: 20px; padding: 20px 22px; text-decoration: none; color: #0F1F2E; display: flex; gap: 16px; align-items: center; box-shadow: 0 1px 2px rgba(15,31,46,.05)"><span style="width: 48px; height: 48px; border-radius: 14px; background: #FDF6EC; color: #B45309; display: flex; align-items: center; justify-content: center; flex: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span style="flex: 1"><span style="display: block; font-weight: 700; font-size: 16px">6 batches expiring</span><span style="font-size: 14px; color: #5B6B7A">₹3.4 L stock within 60 days</span></span><span style="color: #0F766E; font-weight: 700">→</span></a>
+<a class="cd" href="#" style="background: #FFFFFF; border-radius: 20px; padding: 20px 22px; text-decoration: none; color: #0F1F2E; display: flex; gap: 16px; align-items: center; box-shadow: 0 1px 2px rgba(15,31,46,.05)"><span style="width: 48px; height: 48px; border-radius: 14px; background: #FDECEC; color: #B91C1C; display: flex; align-items: center; justify-content: center; flex: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/></svg></span><span style="flex: 1"><span style="display: block; font-weight: 700; font-size: 16px">4 parties overdue</span><span style="font-size: 14px; color: #5B6B7A">₹5.1 L pending 90+ days</span></span><span style="color: #0F766E; font-weight: 700">→</span></a>
+<a class="cd" href="Billing.dc.html" style="background: #FFFFFF; border-radius: 20px; padding: 20px 22px; text-decoration: none; color: #0F1F2E; display: flex; gap: 16px; align-items: center; box-shadow: 0 1px 2px rgba(15,31,46,.05)"><span style="width: 48px; height: 48px; border-radius: 14px; background: #EAF4FB; color: #0369A1; display: flex; align-items: center; justify-content: center; flex: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2Z"/><path d="M9 8h6M9 12h6"/></svg></span><span style="flex: 1"><span style="display: block; font-weight: 700; font-size: 16px">9 MR orders to bill</span><span style="font-size: 14px; color: #5B6B7A">Logged today in the CBO app</span></span><span style="color: #0F766E; font-weight: 700">→</span></a>
+</div>
+</div>
+
+</div>
+</main>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1040}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { r: 'd7' }; }
+  renderVals() {
+    const R = {
+      d7: { label: '7 – 13 Dec 2026', sales: '₹11.4 L', sd: '▲ 8.2%', coll: '₹9.8 L', cd: '▲ 4.1%', bills: '46', bd: '▲ 6 bills', visits: '812', vd: '▲ 3.5%',
+        bars: [52, 61, 48, 70, 66, 58, 74], labels: ['7 Dec', '8', '9', '10', '11', '12', '13'],
+        ev: [{ n: '46', t: 'bills raised to 11 parties' }, { n: '2', t: 'new stockists onboarded' }, { n: '18', t: 'new doctors approved' }, { n: '1', t: 'stock delivery received (GRN)' }] },
+      d15: { label: '29 Nov – 13 Dec 2026', sales: '₹23.9 L', sd: '▲ 6.0%', coll: '₹19.2 L', cd: '▲ 2.8%', bills: '97', bd: '▲ 9 bills', visits: '1,690', vd: '▲ 4.2%',
+        bars: [54, 60, 57, 65, 62, 70, 66, 74], labels: ['29 Nov', '1 Dec', '3', '5', '7', '9', '11', '13'],
+        ev: [{ n: '97', t: 'bills raised to 12 parties' }, { n: '3', t: 'new stockists onboarded' }, { n: '31', t: 'new doctors approved' }, { n: '2', t: 'stock deliveries received' }] },
+      m1: { label: '14 Nov – 13 Dec 2026', sales: '₹48.6 L', sd: '▲ 12.4%', coll: '₹39.1 L', cd: '▲ 7.0%', bills: '214', bd: '▲ 22 bills', visits: '3,420', vd: '▲ 5.1%',
+        bars: [58, 64, 61, 72, 80], labels: ['14 Nov', '21 Nov', '28 Nov', '5 Dec', '12 Dec'],
+        ev: [{ n: '214', t: 'bills raised to 12 parties' }, { n: '12', t: 'month-end statements settled' }, { n: '64', t: 'new doctors approved' }, { n: '4', t: 'stock deliveries received' }] },
+      m2: { label: '14 Oct – 13 Dec 2026', sales: '₹91.8 L', sd: '▲ 10.1%', coll: '₹76.4 L', cd: '▲ 6.3%', bills: '402', bd: '▲ 35 bills', visits: '6,710', vd: '▲ 4.8%',
+        bars: [50, 55, 53, 60, 62, 66, 70, 78], labels: ['14 Oct', '21', '28', '4 Nov', '11', '18', '25', '2 Dec'],
+        ev: [{ n: '402', t: 'bills raised to 13 parties' }, { n: '24', t: 'month-end statements settled' }, { n: '118', t: 'new doctors approved' }, { n: '8', t: 'stock deliveries received' }] },
+      all: { label: 'Jul 2026 (launch) – today', sales: '₹2.31 Cr', sd: '6 months live', coll: '₹1.92 Cr', cd: '83% collected', bills: '1,046', bd: '13 parties', visits: '17,950', vd: '120 doctors',
+        bars: [42, 49, 46, 57, 65, 79], labels: ['Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+        ev: [{ n: '1,046', t: 'bills raised since launch' }, { n: '13', t: 'stockists on RxFlow' }, { n: '120', t: 'doctors approved' }, { n: '15', t: 'MRs using the CBO app' }] },
+      cu: { label: '1 – 13 Dec 2026 (custom)', sales: '₹20.6 L', sd: '▲ 9.3%', coll: '₹16.8 L', cd: '▲ 3.9%', bills: '84', bd: '▲ 7 bills', visits: '1,470', vd: '▲ 4.0%',
+        bars: [56, 62, 59, 68, 64, 72, 75], labels: ['1 Dec', '3', '5', '7', '9', '11', '13'],
+        ev: [{ n: '84', t: 'bills raised to 12 parties' }, { n: '3', t: 'new stockists onboarded' }, { n: '27', t: 'new doctors approved' }, { n: '2', t: 'stock deliveries received' }] }
+    };
+    const names = [['d7', '7D'], ['d15', '15D'], ['m1', '1M'], ['m2', '2M'], ['all', 'Since start'], ['cu', 'Custom 📅']];
+    const r = R[this.state.r];
+    const opts = names.map(([k, l]) => ({ label: k === 'cu' ? 'Custom ▾' : l, bg: k === this.state.r ? '#0F766E' : 'transparent', fg: k === this.state.r ? '#FFFFFF' : '#334452', pick: () => this.setState({ r: k }) }));
+    const last = r.bars.length - 1;
+    const bars = r.bars.map((h, i) => ({ h: h + '%', l: r.labels[i], c: i === last ? '#0F766E' : '#A7E3DA' }));
+    return { range: r, opts, bars };
+  }
+}
+</script>
+</body>
+</html>

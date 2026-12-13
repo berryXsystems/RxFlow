@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; font-family: Inter, system-ui, sans-serif; color: #0F1F2E; background: #F4F8F8; font-variant-numeric: tabular-nums; -webkit-font-smoothing: antialiased; }
+  a { color: #0369A1; text-decoration: none; }
+  a:hover { color: #0F766E; }
+  :focus-visible { outline: 2px solid #0F766E; outline-offset: 2px; border-radius: 6px; }
+  button { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+}
+
+@layer components {
+  .cd { transition: transform .15s, box-shadow .15s; }
+  .cd:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(15,31,46,.10); }
+  .ri:hover { background: rgba(255,255,255,.08); color: #FFFFFF; }
+  .sn:hover { background: #EEF5F4; color: #0F766E; }
+  .seg:hover { color: #0F766E; }
+  .t { border-collapse: separate; border-spacing: 0; overflow: clip; }
+  .t tbody tr:last-child td, .t tbody tr:last-child th { border-bottom: 0; }
+  .t tbody tr:hover td, .t tbody tr:hover th { background: #F8FBFB; }
+  .font-display { font-family: Sora, Inter, sans-serif; }
+  .scroll-x { overflow-x: auto; scrollbar-width: none; }
+  .scroll-x::-webkit-scrollbar { display: none; }
+  .skeleton { background: linear-gradient(90deg, #EEF2F5 0%, #F6F9FB 50%, #EEF2F5 100%); background-size: 200% 100%; animation: sk 1.2s ease-in-out infinite; border-radius: 10px; }
+  @keyframes sk { from { background-position: 200% 0 } to { background-position: -200% 0 } }
+  .input { width: 100%; border: 1px solid #E3EBF0; background: #FFFFFF; border-radius: 10px; padding: 10px 12px; font: inherit; font-size: 14px; color: #0F1F2E; outline: none; }
+  .input:focus { border-color: #0F766E; box-shadow: 0 0 0 3px rgba(15,118,110,.12); }
+}
+
+@media print {
+  .no-print { display: none !important; }
+  body { background: #fff; }
+  .print-area { box-shadow: none !important; margin: 0 !important; }
+}
+
+/* react-day-picker (v8) minimal theme */
+.rdp { --rdp-cell-size: 38px; --rdp-accent-color: #0F766E; --rdp-background-color: #E6F4F1; margin: 0; font-size: 14px; }
+.rdp-day_selected, .rdp-day_selected:hover { background: #0F766E !important; color: #fff !important; }
+.rdp-day_range_middle { background: #E6F4F1 !important; color: #0F766E !important; }
+.rdp-caption_label { font-family: Sora, Inter, sans-serif; font-size: 15px; }
