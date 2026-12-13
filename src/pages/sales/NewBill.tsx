@@ -47,6 +47,11 @@ export default function NewBill() {
   const fefo = React.useCallback((productId: string, qty: number, taken: Map<string, number>) => {
     const out: Row[] = [];
     const bs = db.batches.filter((b) => b.productId === productId && b.hqQty - (taken.get(b.id) ?? 0) > 0 && daysToExpiry(b.expiry) > 90).sort((a, b) => a.expiry.localeCompare(b.expiry));
+    const whole = bs.find((b) => b.hqQty - (taken.get(b.id) ?? 0) >= qty);
+    if (whole) {
+      taken.set(whole.id, (taken.get(whole.id) ?? 0) + qty);
+      return [{ key: rk++, productId, batchId: whole.id, qty, disc: 0 }];
+    }
     let left = qty;
     for (const b of bs) {
       if (left <= 0) break;

@@ -22,8 +22,8 @@ const toDate = (d: string | Date) => (typeof d === 'string' ? parseISO(d) : d);
 /** 13 Dec 2026 */
 export const fdate = (d: string | Date) => format(toDate(d), 'd MMM yyyy');
 export const fdateShort = (d: string | Date) => format(toDate(d), 'd MMM');
-export const ftime = (d: string | Date) => format(toDate(d), 'hh:mm a');
-export const fdatetime = (d: string | Date) => format(toDate(d), 'd MMM yyyy, hh:mm a');
+export const ftime = (d: string | Date) => format(toDate(d), 'h:mm a');
+export const fdatetime = (d: string | Date) => format(toDate(d), 'd MMM yyyy, h:mm a');
 export const fmonth = (d: string | Date) => format(toDate(d), 'MMM yyyy');
 export const fexp = (d: string | Date) => format(toDate(d), 'MM/yy');
 

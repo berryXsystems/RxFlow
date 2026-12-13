@@ -44,11 +44,11 @@ function useBadges(): Record<BadgeKey, number> {
 
 function Rail({ active }: { active?: Area }) {
   return (
-    <nav aria-label="Main" className="no-print sticky top-0 hidden h-screen w-[84px] flex-none flex-col items-center gap-1 overflow-y-auto bg-teal-deep px-2.5 py-[18px] md:flex">
-      <NavLink to="/home" aria-label="RxFlow home" className="mb-3.5"><Logo size={40} /></NavLink>
+    <nav aria-label="Main" className="no-print sticky top-0 hidden h-screen max-h-[calc(100vh)] w-[84px] flex-none flex-col items-center gap-1 overflow-y-auto bg-teal-deep px-2.5 py-[18px] md:flex">
+      <NavLink to="/home" aria-label="RxFlow home" className="mb-3.5 [@media(max-height:860px)]:mb-2"><Logo size={40} /></NavLink>
       {AREAS.map((a) => (
         <NavLink key={a.id} to={a.base} data-tour={`rail-${a.id}`}
-          className={cn('ri flex w-16 flex-none flex-col items-center gap-1 rounded-xl pb-[7px] pt-[9px] text-[10px] font-semibold', a.id === 'settings' && 'mt-auto', active?.id === a.id ? 'bg-teal-rail text-white hover:text-white' : 'text-[#A7CFC9]')}>
+          className={cn('ri flex w-16 flex-none flex-col items-center gap-1 rounded-xl pb-[7px] pt-[9px] text-[10px] font-semibold [@media(max-height:860px)]:gap-0.5 [@media(max-height:860px)]:pb-1 [@media(max-height:860px)]:pt-1.5', a.id === 'settings' && 'mt-auto', active?.id === a.id ? 'bg-teal-rail text-white hover:text-white' : 'text-[#A7CFC9]')}>
           {ICONS[a.id]}
           {a.rail}
         </NavLink>

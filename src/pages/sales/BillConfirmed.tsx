@@ -26,7 +26,7 @@ export default function BillConfirmed() {
   const impact = useStore((s) => (id ? s.impacts[id] : undefined));
   const iv = id ? D.invoice.get(id) : undefined;
   if (!iv || !impact) return <Empty title="Nothing to show" sub="This screen appears right after you confirm a new bill." action={<Button onClick={() => nav('/sales/new')}>Create a bill</Button>} />;
-  const B = (n: number) => <b className="text-white">{n}</b>;
+  const B = (n: number) => <b className="text-white">{num(n)}</b>;
   const mrPct = (n: number) => `${Math.round(n)}%`;
   return (
     <>

@@ -1,4 +1,19 @@
-import { lazy, type ComponentType, type LazyExoticComponent } from 'react';
+import { lazy as reactLazy, type ComponentType, type LazyExoticComponent } from 'react';
+
+const factories: (() => Promise<unknown>)[] = [];
+function lazy(f: () => Promise<{ default: ComponentType }>) {
+  factories.push(f);
+  return reactLazy(f);
+}
+/** Warm every screen in the background so later navigation is instant. */
+export function prefetchScreens() {
+  let i = 0;
+  const next = () => {
+    if (i >= factories.length) return;
+    factories[i++]!().catch(() => undefined).finally(() => setTimeout(next, 30));
+  };
+  setTimeout(next, 1200);
+}
 
 type L = LazyExoticComponent<ComponentType>;
 /** Full path -> screen. Paths missing here render the polished placeholder. */
@@ -8,6 +23,12 @@ export const SCREENS: Record<string, L> = {
   '/home/attention': lazy(() => import('./pages/home/Attention')),
   '/sales': lazy(() => import('./pages/sales/Overview')),
   '/sales/invoices': lazy(() => import('./pages/sales/Invoices')),
+  '/sales/orders': lazy(() => import('./pages/sales/Orders')),
+  '/sales/secondary': lazy(() => import('./pages/sales/Secondary')),
+  '/sales/returns': lazy(() => import('./pages/sales/Returns')),
+  '/sales/notes': lazy(() => import('./pages/sales/Notes')),
+  '/sales/challans': lazy(() => import('./pages/sales/Challans')),
+  '/sales/eway': lazy(() => import('./pages/sales/Eway')),
 };
 export const EXTRA: Record<string, L> = {
   '/sales/new': lazy(() => import('./pages/sales/NewBill')),

@@ -1,10 +1,10 @@
-import { Suspense } from 'react';
+import { Suspense, useEffect } from 'react';
 import { Navigate, Route, Routes } from 'react-router-dom';
 import { AppShell } from './components/AppShell';
 import { Placeholder } from './components/Placeholder';
 import { Skeleton } from './components/ui';
 import { AREAS, fullPath } from './nav';
-import { SCREENS, EXTRA, BARE } from './screens';
+import { SCREENS, EXTRA, BARE, prefetchScreens } from './screens';
 import Login from './pages/Login';
 import { useUI } from './store/ui';
 
@@ -20,6 +20,7 @@ function Loading() {
 
 export default function App() {
   const loggedIn = useUI((s) => s.loggedIn);
+  useEffect(() => prefetchScreens(), []);
   const routes = AREAS.flatMap((a) => a.items.filter((it) => !it.external).map((it) => fullPath(a, it)));
   const MRApp = EXTRA['/mr-app'];
   return (

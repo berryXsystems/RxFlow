@@ -63,7 +63,11 @@ export default function HomeOverview() {
         const docs = approvedDocs.filter((d) => d.decidedOn && inRange(d.decidedOn, r.from, r.to)).length;
         const grns = db.grns.filter((g) => inRange(g.date, r.from, r.to)).length;
         return [
-          { n: num(cur.bills), t: `bills raised to ${cur.parties} ${cur.parties === 1 ? 'party' : 'parties'}` },
+          (() => {
+            const st = new Set(cur.inv.filter((i) => i.partyType === 'stockist').map((i) => i.partyId)).size;
+            const dr = new Set(cur.inv.filter((i) => i.partyType === 'doctor').map((i) => i.partyId)).size;
+            return { n: num(cur.bills), t: `bills raised to ${st} stockist${st === 1 ? '' : 's'}${dr ? ` and ${dr} doctor${dr === 1 ? '' : 's'}` : ''}` };
+          })(),
           onboarded > 0 ? { n: String(onboarded), t: `new stockist${onboarded > 1 ? 's' : ''} onboarded` } : { n: String(settled), t: 'month-end statements settled' },
           { n: String(docs), t: 'new doctors approved' },
           { n: String(grns), t: grns === 1 ? 'stock delivery received (GRN)' : 'stock deliveries received' },

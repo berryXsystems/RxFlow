@@ -43,8 +43,9 @@ function bucketsFor(from: Date, to: Date): Bucket[] {
     return out;
   }
   if (days <= 75) {
-    for (let d = to; d >= from; d = addDays(d, -7)) {
-      const s = addDays(d, -6);
+    const step = days <= 35 ? Math.ceil(days / 5) : 7;
+    for (let d = to; d >= from; d = addDays(d, -step)) {
+      const s = addDays(d, -(step - 1));
       out.unshift({ label: '', from: f(dmax([s, from])), to: f(d) });
     }
     // fold a short leading stub into the next bucket
