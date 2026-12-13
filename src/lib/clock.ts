@@ -8,7 +8,12 @@ export const TODAY_ISO = '2026-12-13';
 const SEED_END_MIN = 19 * 60 + 30;
 let last = SEED_END_MIN;
 
-export function demoNow(): string {
+/** Monotonic demo clock: never earlier than `prev` (the last recorded action, which survives reloads). */
+export function demoNow(prev?: string): string {
+  if (prev?.startsWith('2026-12-13T')) {
+    const pm = Number(prev.slice(11, 13)) * 60 + Number(prev.slice(14, 16));
+    if (pm > last) last = pm;
+  }
   const r = new Date();
   let m = r.getHours() * 60 + r.getMinutes();
   if (m <= last) m = Math.min(last + 1, 23 * 60 + 59);

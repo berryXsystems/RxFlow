@@ -14,7 +14,7 @@ function useSteps(): Step[] {
   return [
     { route: () => '/home', sel: '[data-tour="range"]', title: 'Command Center', body: <>One screen answers <b>“How is the business doing?”</b> Pick any period — 7 days, a month, since launch or custom dates — and every number and chart really recalculates.</> },
     { route: () => '/sales', sel: '[data-tour="pipeline"]', title: 'Sales pipeline', body: <>From an MR's order in the CBO app to a bill, a delivery and the money in the bank. Each step is clickable and shows what is stuck.</> },
-    { route: () => { const o = tourOrder(); return o ? `/sales/new?order=${o.id}&step=3` : '/sales/new'; }, sel: '[data-tour="confirm-bill"]', title: 'Create a bill', body: <>This bill was prefilled from Rahul Mishra's order: batches picked first-expiry-first, PTS rates, and CGST + SGST because the stockist is in UP. Confirm it — one click updates everything.</>, next: 'Confirm bill', action: () => { const b = document.querySelector<HTMLButtonElement>('[data-tour="confirm-bill"]'); if (b && !b.disabled) { b.click(); return true; } return false; } },
+    { route: () => { const o = tourOrder(); return o ? `/sales/new?order=${o.id}&step=3` : '/sales/new'; }, sel: '[data-tour="confirm-bill"]', title: 'Create a bill', body: <>This bill was prefilled from {(() => { const o = tourOrder(); return o ? `${s().db.mrs.find((m) => m.id === o.mrId)?.name}'s order ${o.no}` : 'an MR order'; })()}: batches picked first-expiry-first, PTS rates, and CGST + SGST because the stockist is in UP. Confirm it — one click updates everything.</>, next: 'Confirm bill', action: () => { const b = document.querySelector<HTMLButtonElement>('[data-tour="confirm-bill"]'); if (b && !b.disabled) { b.click(); return true; } return false; } },
     { route: () => { const id = lastImpact(); return id ? `/sales/confirmed/${id}` : null; }, sel: '[data-tour="updated"]', title: 'What RxFlow updated', body: <>HQ batch stock went down, the stockist's stock went up, their outstanding grew, and the MR got credit towards target — all from that one bill, and all in the audit log.</> },
     { route: () => { const iv = s().db.invoices.slice(-1)[0]; const sid = iv?.partyType === 'stockist' ? iv.partyId : 's1'; return `/stockists/statements?m=2026-12&open=${sid}`; }, title: 'Stockist statement', body: <>The stockist's December statement already includes those units: <b>opening + received − sold = closing</b>. At month end you settle it in one click.</> },
     { route: () => '/mr-app', title: 'The MR logs a sale in CBO', body: <>This is what MRs carry. In the middle phone, tap <b>Save sale</b>: it's a sale via the stockist, so the stockist's stock drops and the sale counts for the MR and the doctor. Works offline too.</> },
@@ -77,8 +77,10 @@ export function Tour() {
   const vw = window.innerWidth, vh = window.innerHeight;
   const mobile = vw < 768;
   const W = 340;
-  let pos: React.CSSProperties = { right: 24, bottom: 24 };
-  if (rect && !mobile) {
+  let pos: React.CSSProperties = { left: 108, bottom: 24 };
+  if (rect && !mobile && rect.height > vh * 0.45) {
+    pos = rect.left > W + 30 ? { top: Math.max(56, Math.min(rect.top, vh - 280)), left: rect.left - W - 18 } : { left: 108, bottom: 24 };
+  } else if (rect && !mobile) {
     const below = rect.bottom + 14 + 230 < vh;
     const left = Math.min(Math.max(12, rect.left + rect.width / 2 - W / 2), vw - W - 12);
     pos = below ? { top: rect.bottom + 14, left } : { top: Math.max(12, rect.top - 14 - 240), left };

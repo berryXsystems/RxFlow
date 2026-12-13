@@ -55,7 +55,7 @@ export const useStore = create<State>()(
       impacts: {},
       version: VERSION,
       dispatch: (type, p, opts) => {
-        const action = { type, p, ts: demoNow(), by: opts?.by ?? actorFromSession() } as unknown as Action;
+        const action = { type, p, ts: demoNow(get().journal[get().journal.length - 1]?.ts), by: opts?.by ?? actorFromSession() } as unknown as Action;
         const db = apply(get().db, action);
         set({ db, journal: [...get().journal, action] });
         return db;
